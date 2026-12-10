@@ -1,0 +1,95 @@
+name: 'Tek seferlik 13.30 gönderim provası'
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-delivery-20261210-1330
+  cancel-in-progress: false
+
+jobs:
+  test-delivery:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == '1' && github.actor == 'osmanemresener'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Paketleri kur
+        run: python -m pip install requests websocket-client
+      - name: Veri çekme saatini bekle
+        run: |
+          set -euo pipefail
+          prep=$(date -d '2026-12-10T13:26:00+03:00' +%s)
+          deadline=$(date -d '2026-12-10T13:33:00+03:00' +%s)
+          now=$(date +%s)
+          if (( now >= deadline || prep - now > 2400 )); then
+            echo 'Outside the one-off test window.'
+            exit 1
+          fi
+          if (( prep > now )); then
+            echo 'Waiting for 13:26 Istanbul before refreshing data.'
+            sleep "$((prep - now))"
+          fi
+      - name: Gün içi veriyi çek
+        timeout-minutes: 6
+        run: python fetch_data.py
+      - name: 13.30 provasını üç onaylı adrese gönder
+        env:
+          PANEL_URL: https://osmanemresener.github.io/hisse-performans/
+          MAIL_USER: ${{ secrets.MAIL_USER }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          TEST_RECIPIENTS: ${{ secrets.TEST_20261210_RECIPIENTS }}
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+        run: |
+          python - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          import time
+          from pathlib import Path
+
+          import report
+
+          def recipients(key):
+              return [item.strip().casefold() for item in os.environ.get(key, '').split(',')]
+
+          approved = recipients('TEST_RECIPIENTS')
+          actual = recipients('MAIL_TO')
+          if len(approved) != 3 or len(set(approved)) != 3 or sorted(actual) != sorted(approved):
+              raise SystemExit('The production recipients do not match the three approved test addresses.')
+
+          target = dt.datetime.fromisoformat('2026-12-10T13:30:00+03:00')
+          cutoff = target + dt.timedelta(minutes=3)
+          now = dt.datetime.now(report.IST)
+          if now >= cutoff or (target - now).total_seconds() > 300:
+              raise SystemExit('Outside the one-off send window.')
+          if now < target:
+              time.sleep((target - now).total_seconds())
+          now = dt.datetime.now(report.IST)
+          if not target <= now < cutoff:
+              raise SystemExit('The one-off send window passed.')
+
+          data = json.loads(Path(report.DATA).read_text(encoding='utf-8'))
+          result = report.build(data)
+          age = (now - dt.datetime.fromisoformat(data['updated_at'])).total_seconds()
+          if result['day'] != target.date().isoformat() or not 0 <= age < 600:
+              raise SystemExit('Current intraday data could not be verified.')
+
+          logo = report.logo_png()
+          _, body, plain = report.render(result, now, False, 'cid:yildizlogo' if logo else '', '')
+          disclaimer = '13.30 dağıtım provasıdır. Fiyatlar seans içi verilerdir.'
+          body = body.replace('Gün içi durum', 'Kapanış e-postası provası', 1)
+          body = body.replace('kapanış verisiyle otomatik hazırlanır', 'seans içi verilerle otomatik hazırlanır')
+          body = '<p style="font-weight:bold">[TEST] ' + disclaimer + '</p>' + body
+          subject = '[TEST] Hisse Performans · 13.30 kapanış provası · 10.12.2026'
+          report.send(subject, body, '[TEST] ' + disclaimer + '\n\n' + plain, logo)
+          print('TEK SEFERLIK TEST GONDERILDI', dt.datetime.now(report.IST).isoformat(timespec='seconds'))
+          PY
