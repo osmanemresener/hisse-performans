@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yıldız Holding Hisse Performans Dashboard</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f3f4f6;--surface:#ffffff;--surface2:#f8f9fb;--line:#e3e6eb;--grid:#eef0f3;
+  --text:#0d1420;--text2:#4a5463;--muted:#7b8494;
+  --hdr:#0c1a2e;--hdr2:#13243d;--hdr-line:#22365a;--hdr-text:#ffffff;--hdr-muted:#9fb0c8;
+  --accent:#2a78d6;--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--s4:#4a3aa7;--s5:#c2185b;
+  --up:#0b7a35;--down:#c4302b;--up-bg:#e5f4ea;--down-bg:#fbe9e8;
+  --chip:#eceff3;--shadow:0 1px 2px rgba(13,20,32,.05),0 2px 8px rgba(13,20,32,.04);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --bg:#0b0f16;--surface:#131a24;--surface2:#18202c;--line:#243042;--grid:#1c2532;
+  --text:#f2f5f9;--text2:#b5bfcc;--muted:#7f8b9b;
+  --hdr:#0a1422;--hdr2:#101d30;--hdr-line:#1f3150;
+  --accent:#3987e5;--s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#9085e9;--s5:#e2588c;
+  --up:#3ccf6e;--down:#f07068;--up-bg:#123321;--down-bg:#3a1a19;
+  --chip:#1c2532;--shadow:none;
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0b0f16;--surface:#131a24;--surface2:#18202c;--line:#243042;--grid:#1c2532;
+  --text:#f2f5f9;--text2:#b5bfcc;--muted:#7f8b9b;
+  --hdr:#0a1422;--hdr2:#101d30;--hdr-line:#1f3150;
+  --accent:#3987e5;--s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#9085e9;--s5:#e2588c;
+  --up:#3ccf6e;--down:#f07068;--up-bg:#123321;--down-bg:#3a1a19;
+  --chip:#1c2532;--shadow:none;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+a{color:inherit}
+/* ---------- header ---------- */
+.top{background:var(--hdr);color:var(--hdr-text);border-bottom:1px solid var(--hdr-line)}
+.top-inner{max-width:1200px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:28px;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;line-height:1.1;padding:10px 0}
+.brand small{font-size:10.5px;letter-spacing:.14em;color:var(--hdr-muted);font-weight:600}
+.brand strong{font-size:16px;font-weight:700;letter-spacing:-.01em}
+.brand em{font-size:11px;font-style:italic;font-weight:400;color:var(--hdr-muted);margin-top:3px;letter-spacing:.01em}
+.tabs{display:flex;gap:4px;align-self:stretch}
+.tabs a{display:flex;align-items:center;padding:0 14px;text-decoration:none;color:var(--hdr-muted);font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs a:hover{color:#fff}
+.tabs a[aria-current="page"]{color:#fff;border-bottom-color:var(--accent)}
+.top-right{margin-left:auto;display:flex;align-items:center;gap:12px}
+.seg{display:inline-flex;background:var(--chip);border-radius:8px;padding:3px}
+.seg button{border:0;background:transparent;color:var(--text2);font:inherit;font-weight:500;padding:4px 11px;border-radius:6px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,.14)}
+.top .seg{background:var(--hdr2)}
+.top .seg button{color:var(--hdr-muted)}
+.top .seg button[aria-pressed="true"]{background:#24395c;color:#fff;box-shadow:none}
+.tape{border-top:1px solid var(--hdr-line);background:var(--hdr2)}
+.tape-inner{display:flex;overflow-x:auto;scrollbar-width:none;cursor:grab;user-select:none;-webkit-user-select:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%)}
+.tape-inner::-webkit-scrollbar{display:none}
+.tape-inner.drag{cursor:grabbing}
+.tape-inner.drag .tk-chip{pointer-events:none}
+.tk-set{display:flex;flex:none;padding-left:16px}
+.tk-chip img{-webkit-user-drag:none}
+.tk-chip{display:flex;align-items:center;gap:8px;padding:9px 16px 9px 0;margin-right:16px;border-right:1px solid var(--hdr-line);white-space:nowrap;cursor:pointer;text-decoration:none;color:#fff;font-size:13px}
+.tk-chip b{font-weight:600}
+.tk-chip .p{color:var(--hdr-muted)}
+.tk-chip .c.pos{color:#4fd47e}.tk-chip .c.neg{color:#ff7d74}
+/* ---------- layout ---------- */
+.wrap{max-width:1200px;margin:0 auto;padding:18px 16px 48px}
+.metaline{color:var(--muted);font-size:12.5px;margin-bottom:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.kpi .lab{color:var(--text2);font-size:12px;font-weight:500;margin-bottom:6px}
+.kpi .val{font-size:25px;font-weight:700;letter-spacing:-.015em}
+.kpi .foot{margin-top:4px;font-size:12.5px;color:var(--text2)}
+h2{font-size:15px;margin:0 0 2px;font-weight:600}
+.hint{color:var(--muted);font-size:12px;margin:0 0 14px}
+.grid2{display:grid;grid-template-columns:3fr 2fr;gap:12px;margin-top:12px}
+.mt{margin-top:12px}
+.head-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+/* ---------- logos ---------- */
+.logo{--s:28px;position:relative;flex:none;width:var(--s);height:var(--s);border-radius:50%;background:var(--chip);display:inline-grid;place-items:center;overflow:hidden;font-size:calc(var(--s)*.36);font-weight:700;color:var(--text2)}
+.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .2s}
+.logo img.ok{opacity:1;background:#fff}
+.top .logo{background:#24395c;color:#cfd9e8}
+/* ---------- tables ---------- */
+.tbl-wrap{overflow-x:auto;margin:0 -18px;padding:0;-webkit-overflow-scrolling:touch}
+.tbl-wrap th:first-child,.tbl-wrap td:first-child{padding-left:18px}
+.tbl-wrap th:last-child,.tbl-wrap td:last-child{padding-right:18px}
+/* frozen first column (like Excel freeze panes): company/label stays visible while the rest scrolls */
+.tbl-wrap th:first-child,.tbl-wrap td:first-child{position:sticky;left:0;z-index:2;background:var(--surface)}
+.tbl-wrap tr.me td:first-child{background:var(--surface2)}
+.tbl-wrap.sc th:first-child,.tbl-wrap.sc td:first-child{box-shadow:8px 0 8px -8px rgba(0,0,0,.28)}
+.tbl-wrap.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),rgba(0,0,0,.25));mask-image:linear-gradient(to right,#000 calc(100% - 28px),rgba(0,0,0,.25))}
+.scroll-hint{display:none;font-size:11.5px;color:var(--muted);margin:2px 0 6px}
+.tbl-wrap.more+.scroll-hint{display:block}
+table{width:100%;border-collapse:separate;border-spacing:0}
+th{font-size:11.5px;font-weight:600;color:var(--text2);text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td{padding:10px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap;vertical-align:middle}
+tr:last-child td{border-bottom:0}
+tbody.click tr{cursor:pointer}
+tbody.click tr:hover td{background:var(--surface2)}
+.cocell{display:flex;align-items:center;gap:10px}
+.co{font-weight:600}.tk{color:var(--muted);font-size:12px;font-weight:500}
+.ret{font-weight:600}
+.rel{display:inline-flex;align-items:center;gap:3px;margin-top:3px;font-size:11.5px;font-weight:600;padding:1px 6px;border-radius:5px}
+.rel.up{color:var(--up);background:var(--up-bg)}.rel.down{color:var(--down);background:var(--down-bg)}
+.pos{color:var(--up)}.neg{color:var(--down)}
+.val-cell{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.val-cell small{color:var(--muted);font-size:11.5px}
+/* ---------- charts ---------- */
+.chart{position:relative;width:100%}
+.chart svg{display:block;width:100%;overflow:visible;touch-action:pan-y}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 10px;font-size:12.5px;color:var(--text2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+.lg{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:999px;cursor:pointer}
+.lg.off{color:var(--muted);background:transparent}
+.lg.off i{opacity:.35}
+.lg.peer{font-weight:600;letter-spacing:.01em}
+.lg-sep{width:1px;height:18px;background:var(--line);margin:0 2px}
+.lg-all{border:0;background:var(--chip);color:var(--text2);font:inherit;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;cursor:pointer}
+.pop ol.one{grid-template-columns:1fr}
+.hint-term{border-bottom:1px dotted currentColor;cursor:help}
+.sec-head{margin:28px 0 12px;padding-top:18px;border-top:2px solid var(--line)}
+.sec-title{font-size:18px;margin:0 0 4px;letter-spacing:-.01em}
+.heat td.h{font-weight:600;padding:9px 10px}
+.heat td.h span{display:inline-block;min-width:92px;padding:4px 8px;border-radius:6px}
+.heat .u1 span{background:color-mix(in srgb,var(--up) 12%,transparent);color:var(--up)}
+.heat .u2 span{background:color-mix(in srgb,var(--up) 28%,transparent);color:var(--up)}
+.heat .u3 span{background:color-mix(in srgb,var(--up) 48%,transparent);color:var(--text)}
+.heat .d1 span{background:color-mix(in srgb,var(--down) 12%,transparent);color:var(--down)}
+.heat .d2 span{background:color-mix(in srgb,var(--down) 28%,transparent);color:var(--down)}
+.heat .d3 span{background:color-mix(in srgb,var(--down) 48%,transparent);color:var(--text)}
+.heat tr.me td{background:var(--surface2)}
+.heat tr.sep td{border-top:2px solid var(--line)}
+.flag{color:var(--muted);font-size:12px}
+.navgrid{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:20px;align-items:start}
+.navbig .lab{color:var(--text2);font-size:12px;font-weight:500;margin-bottom:6px}
+.navbig .val{font-size:44px;font-weight:700;letter-spacing:-.02em;line-height:1;color:var(--down)}
+.navbig .foot{margin-top:8px;font-size:12.5px;color:var(--text2)}
+.navparts{display:grid;grid-template-columns:1fr auto;gap:0;border-left:1px solid var(--grid);padding-left:20px;font-size:13.5px}
+.navparts>div{padding:7px 0;border-bottom:1px solid var(--grid)}
+.navparts>div:nth-child(odd){color:var(--text2)}
+.navparts>div:nth-child(even){text-align:right;font-weight:600}
+.navparts>div.tot{border-bottom:0;padding-top:10px;font-weight:700;color:var(--text)}
+.navparts small{display:block;color:var(--muted);font-weight:400;font-size:11.5px}
+.dbar{height:10px;background:var(--chip);border-radius:5px;position:relative;overflow:hidden}
+.dbar i{position:absolute;left:0;top:0;bottom:0;background:var(--down);opacity:.75;border-radius:5px}
+tr.me .dbar i{opacity:1}
+@media (max-width:760px){.navgrid{grid-template-columns:1fr}.navparts{border-left:0;padding-left:0;border-top:1px solid var(--grid);padding-top:8px}}
+.term-pop{position:fixed;z-index:50;width:min(340px,calc(100vw - 32px));background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.18);padding:12px 14px;font-size:12.5px;line-height:1.5;text-align:left;white-space:normal;font-weight:400}
+.term-pop h3{margin:0 0 4px;font-size:13px;font-weight:600}
+.term-pop p{margin:0 0 6px;color:var(--text2)}.term-pop p:last-child{margin:0}
+.term-pop b{color:var(--text)}
+.pop li u{text-decoration:none;color:var(--text2);margin-left:auto;font-size:11.5px;white-space:nowrap}
+.pop .gnote{margin:0 0 8px;padding:8px 10px;background:var(--surface2);border-radius:8px;color:var(--text2);font-size:12px;line-height:1.45}
+.gtag{flex:none;display:inline-block;font-size:10.5px;font-weight:600;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);padding:0 6px;border-radius:999px;margin-left:4px}
+.bars.mbars .row{grid-template-columns:64px 1fr 72px}
+.bars.mbars .track{position:relative;height:18px;display:flex;align-items:center}
+.bars.mbars .fill{background:var(--muted);opacity:.55;border-radius:0 4px 4px 0;height:100%;flex:none}
+.bars.mbars .row.me .fill{background:var(--s1);opacity:1}
+.mbars .row.me .co{font-weight:700;color:var(--s1)}
+.mbars .lbl{margin-left:8px;font-size:12px;color:var(--text2);white-space:nowrap}
+.mbars .v{font-weight:600}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;box-shadow:0 6px 18px rgba(0,0,0,.14);white-space:nowrap;opacity:0;transition:opacity .1s;z-index:3}
+.tip b{font-weight:600}.tip .r{display:flex;justify-content:space-between;gap:14px;color:var(--text2)}.tip .r em{font-style:normal;color:var(--text);font-weight:600}
+.bars .row{display:grid;grid-template-columns:24px 58px 1fr 54px;gap:8px;align-items:center;padding:5px 0;font-size:13px;cursor:pointer}
+.bars .track{height:14px}
+.bars .fill{height:100%;background:var(--s1);border-radius:0 4px 4px 0;min-width:2px}
+.bars .v{text-align:right;color:var(--text2)}
+/* ---------- company page ---------- */
+.picker{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;margin-bottom:12px;scrollbar-width:thin}
+.picker button{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-weight:600;padding:6px 12px 6px 6px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.picker button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.hero{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.hero-id{display:flex;align-items:center;gap:14px;min-width:0}
+.hero h1{font-size:22px;margin:0;line-height:1.2;letter-spacing:-.01em}
+.hero .sub{color:var(--muted);font-size:13px;margin-top:2px}
+.hero-price{text-align:right}
+.hero-price .px{font-size:30px;font-weight:700;letter-spacing:-.02em}
+.hero-price .ch{font-weight:600;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin-top:16px;border-top:1px solid var(--grid);padding-top:14px}
+.stat{padding:0 14px;border-left:1px solid var(--grid)}
+.stat:first-child{padding-left:0;border-left:0}
+.stat .lab{color:var(--muted);font-size:11.5px;font-weight:500;margin-bottom:3px}
+.stat .v{font-weight:600;font-size:15px}
+.stat .s{color:var(--muted);font-size:11.5px;margin-top:1px}
+.range52{position:relative;height:4px;border-radius:2px;background:var(--chip);margin:7px 0 3px}
+.range52 i{position:absolute;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--surface);transform:translateX(-50%)}
+.info{position:relative;display:inline-block}
+.info-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface2);color:var(--text2);font:inherit;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;cursor:pointer}
+.info-btn svg{width:14px;height:14px}
+.pop{position:absolute;left:0;top:calc(100% + 6px);z-index:10;width:min(440px,calc(100vw - 48px));background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.18);padding:12px;display:none}
+.info.open .pop{display:block}
+@media (hover:hover){.info:hover .pop{display:block}}
+.pop h3{margin:0 0 2px;font-size:13px}
+.pop p{margin:0 0 8px;color:var(--muted);font-size:11.5px}
+.pop ol{list-style:none;margin:0;padding:0;max-height:300px;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.pop li{display:flex;gap:6px;align-items:baseline;padding:3px 4px;border-radius:5px;font-size:12px;min-width:0}
+.pop li span{color:var(--muted);font-size:11px;width:20px;text-align:right;flex:none}
+.pop li b{font-weight:600;flex:none}
+.pop li em{font-style:normal;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pop li.me{background:var(--up-bg)}
+.cmp-tbl td,.cmp-tbl th{padding:7px 10px}
+.notes{margin-top:18px;color:var(--muted);font-size:12px;line-height:1.6}
+.notes-h{font-size:12px;font-weight:600;color:var(--text2);margin:0 0 4px}
+/* collapsible notes: ~3 lines visible, fade, expand button */
+.notes-body{max-height:5.8em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 45%,transparent);mask-image:linear-gradient(#000 45%,transparent)}
+.notes.open .notes-body,.notes.fits .notes-body{max-height:none;-webkit-mask-image:none;mask-image:none}
+.notes.fits .notes-more{display:none}
+.notes-more{display:inline-flex;align-items:center;gap:4px;margin:6px 0 2px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text2);font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+.notes-more:hover{background:var(--surface2)}
+.notes-more svg{width:12px;height:12px;transition:transform .2s}
+.notes.open .notes-more svg{transform:rotate(180deg)}
+.notes-disc{margin:6px 0 0}
+.notes p{margin:0 0 4px}
+.warn{display:none;margin-bottom:12px;padding:10px 12px;border-radius:8px;background:var(--down-bg);color:var(--down);font-size:13px}
+.dwarn{display:none;margin-bottom:12px;padding:8px 12px;border-radius:8px;background:var(--surface2);color:var(--text2);font-size:12.5px}
+.dwarn summary{cursor:pointer}.dwarn ul{margin:6px 0 0;padding-left:18px}
+.kpi.pick{cursor:pointer;transition:box-shadow .15s}
+.kpi.pick:hover{box-shadow:0 0 0 1px var(--accent) inset}
+.kpi.pick.on{box-shadow:0 0 0 2px var(--accent) inset}
+#mxBody tr.on td{background:var(--surface2)}
+.kpi .val small{font-size:13px;font-weight:600;color:var(--text2);margin-left:5px;letter-spacing:0}
+.mx-picker{margin:4px 0 12px}
+.mx-picker button{padding:6px 12px;font-weight:600}
+.mx-picker button i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.chart-empty{display:flex;align-items:center;justify-content:center;min-height:180px;color:var(--muted);font-size:13px;text-align:center;padding:0 16px}
+.asof{color:var(--muted);font-size:12px;font-weight:400}
+.err{padding:40px;text-align:center;color:var(--text2)}
+[hidden]{display:none!important}
+@media (max-width:520px){.tabs .tx{display:none}}
+@media (max-width:960px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}.stat{padding:0 12px 0 0;border-left:0}}
+@media (max-width:620px){.tbl-wrap td:first-child{white-space:normal;max-width:156px;min-width:140px}.tbl-wrap td:first-child .cocell{gap:8px}.tbl-wrap .logo{--s:26px!important}.tbl-wrap td:first-child .co{line-height:1.25}.tbl-wrap td:first-child .tk{white-space:nowrap;font-size:11px}.top-inner{gap:0 16px}.tabs{order:3;width:calc(100% + 28px);margin:0 -14px}.tabs a{padding:10px 14px;flex:1;justify-content:center}.hero{grid-template-columns:1fr}.hero-price{text-align:left}.kpi .val{font-size:21px}.pop ol{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand"><small>YILDIZ HOLDİNG</small><strong>Hisse Performans Dashboard</strong><em>Kurumsal Strateji ve İş Geliştirme</em></div>
+    <nav class="tabs" aria-label="Sayfalar">
+      <a href="#grup" data-page="grup">Grup<span class="tx">&nbsp;Performans</span></a>
+      <a href="#sirket" data-page="sirket" id="tabSirket">Şirket<span class="tx">&nbsp;Performans</span></a>
+      <a href="#makro" data-page="makro">Makro<span class="tx">&nbsp;Göstergeler</span></a>
+    </nav>
+    <div class="top-right">
+      <div class="seg" role="group" aria-label="Para birimi">
+        <button data-cur="TRY" aria-pressed="true">TL</button>
+        <button data-cur="USD" aria-pressed="false">USD</button>
+      </div>
+    </div>
+  </div>
+  <div class="tape"><div class="tape-inner" id="tape"></div></div>
+</header>
+
+<main class="wrap">
+  <div class="metaline"><span id="updated">Yükleniyor…</span><span id="srcline"></span></div>
+  <div class="warn" id="stale"></div>
+  <details class="dwarn" id="dwarn"></details>
+
+  <!-- ================= GRUP ================= -->
+  <section id="page-grup">
+    <div class="kpis" id="kpis"></div>
+
+    <div class="card">
+      <h2>Şirket performansı ve sektöre göre durum</h2>
+      <p class="hint">Rozet: şirket getirisi ile kendi sektör endeksinin getirisi arasındaki fark (puan). Yeşil = sektörünü geçiyor, kırmızı = geride. Şirket detayı için satıra tıklayın.</p>
+      <div class="tbl-wrap">
+        <table class="num">
+          <thead><tr><th>Şirket</th><th>Fiyat</th><th><span class="hint-term" data-m="mcap">Piyasa değeri</span></th><th>1 Gün</th><th>1 Ay</th><th>Yılbaşından beri</th><th>1 Yıl</th></tr></thead>
+          <tbody id="tbody" class="click"></tbody>
+        </table>
+      </div>
+      <div class="scroll-hint">Diğer sütunlar için yana kaydırın · ilk sütun sabit</div>
+    </div>
+
+    <div class="card mt">
+      <div class="head-row">
+        <div><h2>7 şirket ve BIST 100</h2><p class="hint" id="gcHint">Dönem başı = 100</p></div>
+        <div class="seg" role="group" aria-label="Dönem" id="rangeGC"></div>
+      </div>
+      <div class="legend" id="gcLegend"></div>
+      <div class="chart" id="gcChart"></div>
+      <div class="tbl-wrap" style="margin-top:14px">
+        <table class="num cmp-tbl">
+          <thead><tr><th></th><th>1 Gün</th><th>1 Ay</th><th>Yılbaşından beri</th><th>1 Yıl</th></tr></thead>
+          <tbody id="gcBody"></tbody>
+        </table>
+      </div>
+      <div class="scroll-hint">Diğer sütunlar için yana kaydırın · ilk sütun sabit</div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <div class="head-row">
+          <div><h2><span class="hint-term" data-m="gmcap">Grup toplam piyasa değeri</span></h2><p class="hint" id="grpHint">7 şirketin toplamı</p></div>
+          <div class="seg" role="group" aria-label="Dönem" id="rangeG"></div>
+        </div>
+        <div class="chart" id="grpChart"></div>
+      </div>
+      <div class="card">
+        <h2>Piyasa değeri dağılımı</h2>
+        <p class="hint" id="barsHint">Grup içindeki pay</p>
+        <div class="bars num" id="bars"></div>
+      </div>
+    </div>
+
+    <div class="card mt">
+      <h2>Değerleme: F/K ve PD/DD</h2>
+      <p class="hint">Sektör değeri = şirketin bağlı olduğu BIST sektör endeksindeki şirketlerin piyasa değeri ağırlıklı çarpanı. Hesaba yalnızca çarpanı pozitif olan şirketler girer (zarar edenlerin F/K'sı hesaplanamaz); parantez içinde kaç şirketin girdiği yazar.</p>
+      <div class="tbl-wrap">
+        <table class="num">
+          <thead><tr><th>Şirket</th><th>Karşılaştırılan endeks</th><th><span class="hint-term" data-m="pe">F/K</span></th><th><span class="hint-term" data-m="spe">Sektör F/K</span></th><th><span class="hint-term" data-m="pb">PD/DD</span></th><th><span class="hint-term" data-m="spb">Sektör PD/DD</span></th></tr></thead>
+          <tbody id="valBody" class="click"></tbody>
+        </table>
+      </div>
+      <div class="scroll-hint">Diğer sütunlar için yana kaydırın · ilk sütun sabit</div>
+    </div>
+  </section>
+
+  <!-- ================= ŞİRKET ================= -->
+  <section id="page-sirket" hidden>
+    <div class="picker" id="picker" role="group" aria-label="Şirket seçimi"></div>
+
+    <div class="card" id="hero"></div>
+
+    <div class="card mt">
+      <div class="head-row">
+        <div><h2>Hisse fiyatı</h2><p class="hint" id="pxHint"></p></div>
+        <div class="seg" role="group" aria-label="Dönem" id="rangeP"></div>
+      </div>
+      <div class="chart" id="pxChart"></div>
+    </div>
+
+    <div class="card mt">
+      <div class="head-row">
+        <div>
+          <h2 id="cmpTitle">Şirket vs sektör</h2>
+          <p class="hint" id="cmpHint">Dönem başı = 100</p>
+        </div>
+        <div class="seg" role="group" aria-label="Dönem" id="rangeC"></div>
+      </div>
+      <div style="margin:-4px 0 12px" id="infoWrap"></div>
+      <div class="legend" id="cmpLegend"></div>
+      <div class="chart" id="cmpChart"></div>
+      <div class="tbl-wrap" style="margin-top:14px">
+        <table class="num cmp-tbl">
+          <thead><tr><th></th><th>1 Gün</th><th>1 Ay</th><th>Yılbaşından beri</th><th>1 Yıl</th></tr></thead>
+          <tbody id="cmpBody"></tbody>
+        </table>
+      </div>
+      <div class="scroll-hint">Diğer sütunlar için yana kaydırın · ilk sütun sabit</div>
+    </div>
+
+    <div class="card mt" id="mcapCard">
+      <h2>Piyasa değeri: şirket ve rakipleri</h2>
+      <p class="hint" id="mcapHint"></p>
+      <div class="bars mbars num" id="mcapBars"></div>
+    </div>
+
+    <section id="navSec" hidden>
+      <div class="sec-head"><h2 class="sec-title">Net Aktif Değer İskontosu</h2><p class="hint">Girişim sermayesi yatırım ortaklıkları portföylerini bilançoda gerçeğe uygun değerle taşır; bu yüzden <b>bilançodaki özkaynak = net aktif değer (NAD)</b>. İskonto = 1 − piyasa değeri / özkaynak.</p></div>
+      <div class="card">
+        <div class="navgrid">
+          <div class="navbig">
+            <div class="lab">NAD iskontosu</div>
+            <div class="val num" id="navPct"></div>
+            <div class="foot num" id="navFoot"></div>
+          </div>
+          <div class="navparts num" id="navParts"></div>
+        </div>
+      </div>
+      <div class="card mt">
+        <div class="head-row">
+          <div><h2>İskontonun seyri</h2><p class="hint" id="navHint">Günlük piyasa değeri / o tarihte geçerli son bilanço özkaynağı</p></div>
+          <div class="seg" role="group" aria-label="Dönem" id="rangeNV"></div>
+        </div>
+        <div class="legend" id="navLegend"></div>
+        <div class="chart" id="navChart"></div>
+      </div>
+      <div class="card mt">
+        <h2>Emsal GSYO'lar</h2>
+        <p class="hint">Borsadaki diğer girişim sermayesi yatırım ortaklıkları, aynı yöntemle. Her şirketin son bilanço özkaynağı kullanılır (bilanço tarihi özkaynağın altında). Çubuk uzunluğu = iskonto. Medyan, Gözde hariç emsallerden hesaplanır.</p>
+        <div class="tbl-wrap">
+          <table class="num">
+            <thead><tr><th>Şirket</th><th><span class="hint-term" data-m="mcap">Piyasa değeri</span></th><th><span class="hint-term" data-m="nav">Özkaynak (NAD)</span></th><th><span class="hint-term" data-m="pb">PD/DD</span></th><th><span class="hint-term" data-m="disc">İskonto</span></th><th style="width:34%"></th></tr></thead>
+            <tbody id="navPeers"></tbody>
+          </table>
+        </div>
+        <div class="scroll-hint">Diğer sütunlar için yana kaydırın · ilk sütun sabit</div>
+      </div>
+    </section>
+
+    <section id="globalSec" hidden>
+      <div class="sec-head"><h2 class="sec-title">Global Benchmark</h2><p class="hint">Ülker'in global emsalleri. Para birimleri ve piyasalar farklı olduğu için fiyatlar değil, her şirketin <b>kendi pazarına ya da sektörüne göre durumu</b> karşılaştırılır.</p></div>
+
+      <div class="card">
+        <div class="head-row">
+          <div><h2 id="heatTitle">Her şirket kendi pazarına göre</h2><p class="hint" id="heatHint"></p></div>
+          <div class="seg" role="group" aria-label="Karşılaştırma" id="heatMode"></div>
+        </div>
+        <div class="tbl-wrap">
+          <table class="num heat">
+            <thead><tr><th>Şirket</th><th>Karşılaştırılan endeks</th><th>1 Ay</th><th>Yılbaşından beri</th><th>1 Yıl</th></tr></thead>
+            <tbody id="heatBody"></tbody>
+          </table>
+        </div>
+        <div class="scroll-hint">Diğer sütunlar için yana kaydırın · ilk sütun sabit</div>
+        <p class="hint" id="heatSummary" style="margin:12px 0 0"></p>
+      </div>
+
+      <div class="card mt">
+        <div class="head-row">
+          <div><h2>Ülker vs global rakipler · USD bazında</h2><p class="hint" id="glHint">Dönem başı = 100 · tüm çizgiler USD</p></div>
+          <div class="seg" role="group" aria-label="Dönem" id="rangeGL"></div>
+        </div>
+        <div style="margin:-4px 0 12px" id="glInfo"></div>
+        <div class="legend" id="glLegend"></div>
+        <div class="chart" id="glChart"></div>
+        <div class="tbl-wrap" style="margin-top:14px">
+          <table class="num cmp-tbl">
+            <thead><tr><th></th><th>1 Gün</th><th>1 Ay</th><th>Yılbaşından beri</th><th>1 Yıl</th></tr></thead>
+            <tbody id="glBody"></tbody>
+          </table>
+        </div>
+        <div class="scroll-hint">Diğer sütunlar için yana kaydırın · ilk sütun sabit</div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= MAKRO ================= -->
+  <section id="page-makro" hidden>
+    <div class="kpis" id="mxKpis"></div>
+
+    <div class="card">
+      <h2>Makro göstergeler: fiyat ve getiriler</h2>
+      <p class="hint">Döviz kurları TL, emtialar USD cinsinden. Emtialar en yakın vadeli kontrat fiyatıdır. Grafikte görmek için satıra tıklayın.</p>
+      <div class="tbl-wrap">
+        <table class="num">
+          <thead><tr><th>Gösterge</th><th>Fiyat</th><th>1 Gün</th><th>1 Ay</th><th>Yılbaşından beri</th><th>1 Yıl</th><th>3 Yıl</th><th>5 Yıl</th></tr></thead>
+          <tbody id="mxBody" class="click"></tbody>
+        </table>
+      </div>
+      <div class="scroll-hint">Diğer sütunlar için yana kaydırın · ilk sütun sabit</div>
+    </div>
+
+    <div class="card mt" id="mxPriceCard">
+      <div class="head-row">
+        <div><h2 id="mxPxTitle">Fiyat</h2><p class="hint" id="mxPxHint"></p></div>
+        <div class="seg" role="group" aria-label="Dönem" id="rangeMP"></div>
+      </div>
+      <div class="picker mx-picker" id="mxPicker" role="group" aria-label="Gösterge seçimi"></div>
+      <div class="chart" id="mxPxChart"></div>
+    </div>
+
+    <div class="card mt">
+      <div class="head-row">
+        <div><h2>USD bazında karşılaştırma</h2><p class="hint" id="mxIxHint">Dönem başı = 100</p></div>
+        <div class="seg" role="group" aria-label="Dönem" id="rangeMI"></div>
+      </div>
+      <div class="legend" id="mxLegend"></div>
+      <div class="chart" id="mxIxChart"></div>
+      <div class="tbl-wrap" style="margin-top:14px">
+        <table class="num cmp-tbl">
+          <thead><tr><th>USD bazında</th><th>1 Gün</th><th>1 Ay</th><th>Yılbaşından beri</th><th>1 Yıl</th><th>3 Yıl</th><th>5 Yıl</th></tr></thead>
+          <tbody id="mxIxBody"></tbody>
+        </table>
+      </div>
+      <div class="scroll-hint">Diğer sütunlar için yana kaydırın · ilk sütun sabit</div>
+    </div>
+  </section>
+
+  <div class="notes" id="notes">
+    <p class="notes-h">Kaynaklar ve yöntem</p>
+    <div class="notes-body" id="notesBody">
+    <p class="nt-stock"><b>Kaynaklar:</b> Fiyat, endeks geçmişi, endeks bileşenleri, piyasa değeri, F/K ve PD/DD: TradingView. USD/TRY: TradingView ve Yahoo Finance. Veriler yaklaşık 15 dakika gecikmelidir; hafta içi 10:20–18:50 arasında yarım saatte bir güncellenir (18:50 güncellemesi günün kapanışını alır). Açık sayfa yeni veriyi 10 dakikada bir kendiliğinden çeker.</p>
+    <p class="nt-stock"><b>Sektör endeksleri:</b> ULKER, BESLR → BIST Gıda İçecek (XGIDA) · SOKM, BIZIM → BIST Ticaret (XTCRT) · GOZDE → BIST Mali (XUMAL) · PENTA → BIST Teknoloji (XUTEK) · MAKTK → BIST Metal Eşya Makina (XMESY) ve BIST Sınai (XUSIN). Genel karşılaştırma: BIST 100. GOZDE'nin değerleme karşılaştırmasında bankalar hariç tutulur.</p>
+    <p class="nt-stock"><b>Rakip endeksi (XRAKIP):</b> Her şirket için borsadaki doğrudan rakiplerinden hesaplanan, piyasa değeri ağırlıklı fiyat endeksi. Tek şirketin (ya da aynı gruba ait şirketlerin toplamının) ağırlığı en fazla %40 ile sınırlıdır, ağırlıklar her gün yeniden hesaplanır. Ağırlıklar bir önceki kapanıştaki piyasa değerine göre belirlenir. Bir rakip o gün işlem görmediyse (tatil, işlem durdurma) son fiyatıyla tutulur, hareketi ilk işlem gününde endekse yansır; 30 günden uzun süre işlem görmeyen rakip, yeniden işlem görene kadar endeks dışında kalır. ŞOK ve Bizim Toptan aynı gıda perakende rakip endeksini kullanır. Ülker ve Makina Takım için rakip endeksi kullanılmaz: Ülker'in borsadaki rakipleri ölçek olarak çok küçük kalıyor, Makina Takım'ın ise borsada doğrudan rakibi yok; bu iki şirket sektör ve pazar endeksleriyle karşılaştırılır. Resmi bir BIST endeksi değildir; rakip listeleri Yıldız Holding strateji ekibince belirlenmiştir.</p>
+    <div id="navNote" hidden></div>
+    <div id="macroNote" hidden></div>
+    <p class="nt-stock"><b>Fiyatlar</b> bedelsiz sermaye artırımı ve bölünmelere göre düzeltilmiştir. <b>Geçmiş piyasa değerleri</b> (grup toplamı grafiği ve endeks ağırlıkları) bugünkü hisse adediyle hesaplanır; geçmişteki bedelli sermaye artırımları ayrıca dikkate alınmaz. <b>USD görünümü:</b> her günün fiyatı o günün USD/TRY kuruyla çevrilir.</p>
+    </div>
+    <button class="notes-more" id="notesMore" aria-expanded="false" aria-controls="notesBody"><span>Tüm açıklamaları göster</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2.5 4.5 6 8l3.5-3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <p class="notes-disc">Bilgi amaçlıdır, yatırım tavsiyesi değildir.</p>
+  </div>
+</main>
+
+<script>
+const state={page:'grup',cur:'TRY',sel:'ULKER',rangeG:'1Y',rangeP:'1M',rangeC:'1M',rangeGC:'1Y',rangeGL:'1M',rangeNV:'1M',rangeMP:'1Y',rangeMI:'1Y',mxSel:'USDTRY',mxhidden:new Set(),heatMode:'pazar',data:null,hidden:new Set(),visFor:null,ghidden:new Set(),glhidden:null,nvhidden:null};
+const nf=(d)=>new Intl.NumberFormat('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const css=(v)=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const $=(id)=>document.getElementById(id);
+const DAYS=['Paz','Pzt','Sal','Çar','Per','Cum','Cmt'];
+const MN=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+
+/* ---------- data helpers ---------- */
+function makeLookup(hist){const d=hist.map(r=>r[0]),v=hist.map(r=>r[1]);
+  return (k)=>{let lo=0,hi=d.length-1,a=-1;while(lo<=hi){const m=(lo+hi)>>1;if(d[m]<=k){a=m;lo=m+1}else hi=m-1}return a<0?null:v[a]};}
+let fxAt=null;
+function conv(hist){if(state.cur==='TRY')return hist;
+  return hist.map(([d,v])=>{const f=fxAt(d.slice(0,10));return [d,f?v/f:null]}).filter(r=>r[1]!=null);}
+function shiftDate(iso,{m=0,d=0}){ // month-safe: 31 Mar −1 ay = 28/29 Şub (not 3 Mar)
+  const [y,mo,da]=iso.slice(0,10).split('-').map(Number);let M=mo-1-m,Y=y+Math.floor(M/12);M=((M%12)+12)%12;
+  const dim=new Date(Date.UTC(Y,M+1,0)).getUTCDate();const x=new Date(Date.UTC(Y,M,Math.min(da,dim)));x.setUTCDate(x.getUTCDate()-d);return x.toISOString().slice(0,10)}
+function baseDate(last,k){if(k==='1H')return shiftDate(last,{d:7});if(k==='1M')return shiftDate(last,{m:1});if(k==='1Y')return shiftDate(last,{m:12});if(k==='3Y')return shiftDate(last,{m:36});if(k==='5Y')return shiftDate(last,{m:60});if(k==='YTD')return (+last.slice(0,4)-1)+'-12-31'}
+function returns(hist){if(!hist||hist.length<2)return {};const last=hist.at(-1),at=makeLookup(hist),r={};
+  r['1D']=(last[1]/hist.at(-2)[1]-1)*100;
+  for(const k of ['1M','YTD','1Y']){const b=at(baseDate(last[0],k));r[k]=b?(last[1]/b-1)*100:null}return r;}
+function sliceRange(hist,k){const b=baseDate(hist.at(-1)[0],k);const i=hist.findIndex(r=>r[0]>b);return hist.slice(Math.max(0,i-1));}
+function sliceWeek(intra){const b=shiftDate(intra.at(-1)[0],{d:7});return intra.filter(r=>r[0].slice(0,10)>b);}
+function groupHistory(){const D=state.data,dates=D.benchmarks.XU100.history.map(r=>r[0]);
+  const L=D.companies.map(c=>({at:makeLookup(c.history),sh:c.shares,first:c.history[0][0]}));
+  const start=L.reduce((m,l)=>l.first>m?l.first:m,'0');
+  return dates.filter(d=>d>=start).map(d=>[d,L.reduce((s,l)=>s+(l.at(d)||0)*l.sh,0)]);}
+function groupIntraday(){const D=state.data;const cs=D.companies.filter(c=>c.intraday&&c.intraday.length);
+  if(cs.length<D.companies.length)return [];
+  const ts=[...new Set(cs.flatMap(c=>c.intraday.map(r=>r[0])))].sort();
+  const start=cs.reduce((m,c)=>c.intraday[0][0]>m?c.intraday[0][0]:m,'0');
+  const L=cs.map(c=>({at:makeLookup(c.intraday),sh:c.shares}));
+  return ts.filter(t=>t>=start).map(t=>[t,L.reduce((s,l)=>s+(l.at(t)||0)*l.sh,0)]);}
+const co=(t)=>state.data.companies.find(c=>c.ticker===t);
+
+/* ---------- formatting ---------- */
+function money(v,short=true){if(v==null||isNaN(v))return '–';const usd=state.cur==='USD';
+  if(short){if(Math.abs(v)>=1e9)return (usd?'$':'')+nf(Math.abs(v)>=1e11?0:1).format(v/1e9)+(usd?' mlr':' mlr TL');
+    if(Math.abs(v)>=1e6)return (usd?'$':'')+nf(0).format(v/1e6)+(usd?' mn':' mn TL');}
+  return usd?'$'+nf(v<10?3:2).format(v):nf(2).format(v)+' TL';}
+function pct(v,d=1){if(v==null||isNaN(v))return '–';return (v>0?'+':v<0?'−':'')+nf(d).format(Math.abs(v))+'%'}
+function pp(v){return (v>0?'+':v<0?'−':'')+nf(1).format(Math.abs(v))+' puan'}
+function cls(v){return v>0?'pos':v<0?'neg':''}
+// Turkish possessive suffix for a formatted number: 74 -> "'ü", 12,7 -> "'si", 40 -> "'ı"
+function ek(str){const d=String(str).replace(/[^0-9]/g,'');const one={'1':"'i",'2':"'si",'3':"'ü",'4':"'ü",'5':"'i",'6':"'sı",'7':"'si",'8':"'i",'9':"'u"},
+  ten={'1':"'u",'2':"'si",'3':"'u",'4':"'ı",'5':"'si",'6':"'ı",'7':"'i",'8':"'i",'9':"'ı"};const l=d.slice(-1);if(l&&l!=='0')return one[l];if(String(str).includes(','))return "'ı";const t=d.slice(-2,-1);return t&&t!=='0'?ten[t]:"'ü"}
+function median(a){const v=a.filter(x=>x!=null&&!isNaN(x)).sort((x,y)=>x-y),n=v.length;if(!n)return null;return n%2?v[(n-1)/2]:(v[n/2-1]+v[n/2])/2}
+function cutTo(hist,end){return hist.filter(r=>r[0].slice(0,10)<=end)}
+/* stale check: runs are weekdays 10:20–18:50 Istanbul (UTC+3, no DST), every 30 min */
+function lastSlot(nowMs){const H=36e5,IST=3*H;const t=new Date(nowMs+IST);
+  for(let k=0;k<10;k++){const day=new Date(Date.UTC(t.getUTCFullYear(),t.getUTCMonth(),t.getUTCDate()-k));const wd=day.getUTCDay();if(wd===0||wd===6)continue;
+    for(let m=18*60+50;m>=10*60+20;m-=30){const slot=day.getTime()+m*6e4-IST;if(slot<=nowMs)return slot}}return null}
+// e = latest run that should have finished (runs take a few minutes), p = the one before; warn only if both were missed
+function staleInfo(updMs,nowMs){const e=lastSlot(nowMs-15*6e4);if(e==null)return null;const p=lastSlot(e-6e4);if(p==null)return null;return updMs<p-5*6e4?{hours:(nowMs-updMs)/36e5,slot:e}:null}
+function fmtDateTR(s){const [y,m,d]=s.slice(0,10).split('-');return `${d}.${m}.${y}`+(s.length>10?' '+s.slice(11,16):'')}
+const LOGO_OVERRIDE={BESLR:"data:image/png;base64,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"};
+function logo(c,size=28){const ini=c.ticker.slice(0,2);
+  const src=LOGO_OVERRIDE[c.ticker]||(c.logoid?`https://s3-symbol-logo.tradingview.com/${c.logoid}--big.svg`:null);
+  const img=src?`<img src="${src}" alt="" onload="this.classList.add('ok')" onerror="this.remove()">`:'';
+  return `<span class="logo" style="--s:${size}px" aria-hidden="true">${ini}${img}</span>`;}
+function relBadge(v,b){if(v==null||b==null)return '';const d=v-b;return `<div><span class="rel ${d>=0?'up':'down'}" title="Sektör: ${pct(b)}">${d>=0?'▲':'▼'} ${pp(d)}</span></div>`}
+
+/* ---------- shared bits ---------- */
+function computeRows(){const D=state.data;const bm={};for(const k in D.benchmarks)bm[k]=returns(conv(D.benchmarks[k].history));
+  return {bm,rows:D.companies.map(c=>{const h=conv(c.history),fx=state.cur==='USD'?fxAt(c.history.at(-1)[0]):1;
+    return {c,h,r:returns(h),last:h.at(-1)[1],mcap:c.mcap/fx,b:bm[c.bench]}})};}
+function renderTape(rows,bm){const D=state.data;const x=D.benchmarks.XU100.history;const xr=(x.at(-1)[1]/x.at(-2)[1]-1)*100;
+  tapeBuild(`<a class="tk-chip" href="#grup"><b>BIST 100</b><span class="p num">${nf(0).format(x.at(-1)[1])}</span><span class="c num ${cls(xr)}">${pct(xr)}</span></a>`+
+  rows.map(r=>`<a class="tk-chip" href="#sirket/${r.c.ticker}">${logo(r.c,20)}<b>${r.c.ticker}</b><span class="p num">${money(r.last,false)}</span><span class="c num ${cls(r.r['1D'])}">${pct(r.r['1D'])}</span></a>`).join(''));}
+
+
+/* ---------- ticker tape: slow continuous scroll like a TV news strip ----------
+   The chips are repeated (n copies) so the strip loops seamlessly. It moves on its own; it stops while the
+   mouse is over it, while it is dragged (mouse) or touched/swiped (phone), and starts again a moment later. */
+const TAPE={html:'',n:0,pos:0,set:0,w:0,hover:false,drag:null,moved:false,until:0,last:0,speed:30,
+  reduce:matchMedia('(prefers-reduced-motion: reduce)').matches};
+function tapeBuild(html){const el=$('tape');
+  if(html===TAPE.html&&el.childElementCount)return;          // nothing changed: keep the strip moving
+  TAPE.html=html;el.innerHTML=`<div class="tk-set">${html}</div>`;tapeFill();}
+function tapeFill(){const el=$('tape'),w=el.firstElementChild?el.firstElementChild.offsetWidth:0;if(!w)return;
+  const n=Math.max(3,Math.ceil(el.clientWidth/w)+2);
+  if(n!==TAPE.n||el.childElementCount!==n||w!==TAPE.w){const frac=TAPE.w?((TAPE.pos%TAPE.w)/TAPE.w):0;
+    el.innerHTML=Array.from({length:n},(_,i)=>`<div class="tk-set"${i?' aria-hidden="true"':''}>${TAPE.html}</div>`).join('');
+    el.querySelectorAll('.tk-set[aria-hidden] a').forEach(a=>a.tabIndex=-1);
+    TAPE.n=n;TAPE.w=w;TAPE.pos=w+frac*w;tapeApply();}}
+function tapeWrap(){const w=TAPE.w;if(!w)return;while(TAPE.pos>=2*w)TAPE.pos-=w;while(TAPE.pos<w)TAPE.pos+=w}
+function tapeApply(){const el=$('tape');tapeWrap();TAPE.set=Math.round(TAPE.pos);el.scrollLeft=TAPE.set}
+function tapeHold(ms){TAPE.until=performance.now()+ms}
+function tapeTick(t){const dt=TAPE.last?Math.min(t-TAPE.last,100):0;TAPE.last=t;
+  if(TAPE.w&&!TAPE.reduce&&!TAPE.hover&&!TAPE.drag&&t>TAPE.until){TAPE.pos+=TAPE.speed*dt/1000;tapeApply()}
+  requestAnimationFrame(tapeTick)}
+(function(){const el=$('tape');
+  el.addEventListener('scroll',()=>{if(Math.abs(el.scrollLeft-TAPE.set)>1){   // moved by a finger or trackpad, not by us
+    TAPE.pos=el.scrollLeft;tapeHold(3000);const before=TAPE.pos;tapeWrap();if(TAPE.pos!==before)tapeApply();else TAPE.set=el.scrollLeft}},{passive:true});
+  el.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')TAPE.hover=true});
+  el.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){TAPE.hover=false;if(!TAPE.drag)tapeHold(1200)}});
+  el.addEventListener('touchstart',()=>tapeHold(1e9),{passive:true});
+  el.addEventListener('touchend',()=>tapeHold(3000),{passive:true});
+  el.addEventListener('touchcancel',()=>tapeHold(3000),{passive:true});
+  // mouse: grab and drag the strip
+  el.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;TAPE.drag={x:e.clientX,p:TAPE.pos,id:e.pointerId};TAPE.moved=false});
+  el.addEventListener('pointermove',e=>{if(!TAPE.drag)return;const dx=e.clientX-TAPE.drag.x;if(!TAPE.moved&&Math.abs(dx)>4){TAPE.moved=true;el.classList.add('drag');try{el.setPointerCapture(TAPE.drag.id)}catch(_){}}
+    if(TAPE.moved){TAPE.pos=TAPE.drag.p-dx;tapeApply()}});
+  const end=e=>{if(!TAPE.drag)return;TAPE.drag=null;el.classList.remove('drag');tapeHold(1200);if(TAPE.moved)setTimeout(()=>{TAPE.moved=false},0)};
+  el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
+  el.addEventListener('click',e=>{if(TAPE.moved){e.preventDefault();e.stopPropagation();TAPE.moved=false}},true);   // a drag is not a click
+  el.addEventListener('dragstart',e=>e.preventDefault());
+  addEventListener('resize',()=>{TAPE.n=0;tapeFill()});
+  requestAnimationFrame(tapeTick);})();
+
+/* ---------- GRUP page ---------- */
+function renderGroup(rows,bm){const D=state.data;
+  const gh=conv(groupHistory()),gr=returns(gh),gLast=gh.at(-1)[1];
+  const xr=bm.XU100,xLast=D.benchmarks.XU100.history.at(-1)[1];
+  const beat=k=>rows.filter(x=>x.r[k]!=null&&x.b[k]!=null&&x.r[k]>x.b[k]).length;
+  $('kpis').innerHTML=`
+    <div class="card kpi"><div class="lab"><span class="hint-term" data-m="gmcap">Grup toplam piyasa değeri</span></div><div class="val num">${money(gLast)}</div>
+      <div class="foot num"><span class="${cls(gr['1D'])}">${pct(gr['1D'])}</span> bugün · <span class="${cls(gr['YTD'])}">${pct(gr['YTD'])}</span> yılbaşından beri</div></div>
+    <div class="card kpi"><div class="lab">BIST 100</div><div class="val num">${nf(0).format(xLast)}</div>
+      <div class="foot num"><span class="${cls(xr['1D'])}">${pct(xr['1D'])}</span> bugün · <span class="${cls(xr['YTD'])}">${pct(xr['YTD'])}</span> YB${state.cur==='USD'?' (USD)':''}</div></div>
+    <div class="card kpi"><div class="lab">Sektörünü geçen şirket</div><div class="val num">${beat('1M')} / ${rows.length}</div>
+      <div class="foot">son 1 ayda · yılbaşından beri ${beat('YTD')} / ${rows.length}</div></div>
+    <div class="card kpi"><div class="lab">USD / TRY</div><div class="val num">${nf(2).format(D.fx.last)}</div>
+      <div class="foot num">yılbaşından beri ${pct(returns(D.fx.history)['YTD'])}</div></div>`;
+  const cell=(x,k)=>`<td><div class="ret ${cls(x.r[k])}">${pct(x.r[k])}</div>${relBadge(x.r[k],x.b&&x.b[k])}</td>`;
+  $('tbody').innerHTML=rows.map(x=>`
+    <tr data-t="${x.c.ticker}"><td><div class="cocell">${logo(x.c,32)}<div><div class="co">${x.c.name}</div><div class="tk">${x.c.ticker} · ${x.c.bench}</div></div></div></td>
+      <td>${money(x.last,false)}</td><td>${money(x.mcap)}</td>${cell(x,'1D')}${cell(x,'1M')}${cell(x,'YTD')}${cell(x,'1Y')}</tr>`).join('');
+  const tot=rows.reduce((s,x)=>s+x.mcap,0),mx=Math.max(...rows.map(x=>x.mcap));
+  $('bars').innerHTML=[...rows].sort((a,b)=>b.mcap-a.mcap).map(x=>`
+    <div class="row" data-t="${x.c.ticker}" title="${x.c.name}: ${money(x.mcap)}">${logo(x.c,22)}<div>${x.c.ticker}</div>
+      <div class="track"><div class="fill" style="width:${x.mcap/mx*100}%"></div></div><div class="v">%${nf(1).format(x.mcap/tot*100)}</div></div>`).join('');
+  $('barsHint').textContent=`Grup içindeki pay · toplam ${money(tot)}`;
+  // group comparison: BIST 100 + 7 companies, indexed to 100
+  const COC=['#2a78d6','#eb6834','#1baf7a','#eda100','#e87ba4','#4a3aa7','#e34948'],COD=['#3987e5','#d95926','#199e70','#c98500','#d55181','#9085e9','#e66767'];
+  const dk=document.documentElement.dataset.theme==='dark'||(matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement.dataset.theme!=='light');
+  const gser=[{key:'XU100',name:'BIST 100',color:css('--muted'),h:sliceRange(conv(D.benchmarks.XU100.history),state.rangeGC),w:2.5},
+    ...rows.map((x,i)=>({key:x.c.ticker,name:x.c.ticker,color:(dk?COD:COC)[i%7],h:sliceRange(x.h,state.rangeGC),w:1.8}))]
+    .map(s=>{const b=s.h[0]?s.h[0][1]:1;return {...s,h:s.h.map(([d,v])=>[d,v/b*100])}});
+  const gvis=gser.filter(s=>!state.ghidden.has(s.key));
+  $('gcHint').textContent=`Dönem başı = 100 · ${state.cur==='USD'?'USD bazında':'TL bazında'} · çizgileri açıp kapatmak için tıklayın`;
+  const allOn=rows.every(x=>!state.ghidden.has(x.c.ticker));
+  $('gcLegend').innerHTML=gser.map(s=>`<button class="lg ${state.ghidden.has(s.key)?'off':''}" data-k="${s.key}" aria-pressed="${!state.ghidden.has(s.key)}"><i style="background:${s.color}"></i>${s.name}</button>`).join('')+
+    `<button class="lg-all" id="gcAll">${allOn?'Şirketleri gizle':'Tüm şirketleri göster'}</button>`;
+  $('gcLegend').querySelectorAll('.lg').forEach(b=>b.onclick=()=>{const k=b.dataset.k;state.ghidden.has(k)?state.ghidden.delete(k):state.ghidden.add(k);render()});
+  $('gcAll').onclick=()=>{allOn?rows.forEach(x=>state.ghidden.add(x.c.ticker)):rows.forEach(x=>state.ghidden.delete(x.c.ticker));render()};
+  if(gvis.length)lineChart($('gcChart'),gvis,{height:300,fmt:v=>nf(0).format(v),tipFmt:v=>`${nf(1).format(v)} (${pct(v-100)})`,endLabels:true});
+  else $('gcChart').innerHTML='<div class="chart-empty">Tüm çizgiler gizli. Göstermek için yukarıdaki kutucuklardan en az birine tıklayın.</div>';
+  const KK=['1D','1M','YTD','1Y'];
+  $('gcBody').innerHTML=gser.filter(s=>!state.ghidden.has(s.key)).map(s=>{const r=s.key==='XU100'?xr:rows.find(x=>x.c.ticker===s.key).r;
+    return `<tr><td><span style="display:inline-flex;align-items:center;gap:8px"><i style="width:12px;height:3px;border-radius:2px;background:${s.color};display:inline-block"></i>${s.key==='XU100'?'BIST 100':s.name+' · '+rows.find(x=>x.c.ticker===s.key).c.name}</span></td>${KK.map(k=>`<td class="${cls(r[k])}">${pct(r[k])}</td>`).join('')}</tr>`}).join('');
+  // group chart
+  let g,intra=false;
+  if(state.rangeG==='1H'){const gi=groupIntraday();if(gi.length>1){g=conv(sliceWeek(gi));intra=true}else g=sliceRange(gh,'1H')}
+  else g=sliceRange(gh,state.rangeG);
+  lineChart($('grpChart'),[{name:'Toplam piyasa değeri',color:css('--s1'),h:g}],{height:250,area:true,intra,fmt:v=>money(v),tipFmt:v=>money(v)});
+  const gch=(g.at(-1)[1]/g[0][1]-1)*100;
+  $('grpHint').innerHTML=`7 şirketin toplamı · seçili dönemde <span class="${cls(gch)}">${pct(gch)}</span> ${state.cur==='USD'?'(USD)':'(TL)'}`;
+  const vc=(v,s)=>{if(v==null)return '<td>–</td>';let tag='';if(s){const d=(v/s-1)*100;tag=`<small>sektörün %${nf(0).format(Math.abs(d))} ${d<0?'altında':'üstünde'}</small>`}
+    return `<td><div class="val-cell"><span>${nf(1).format(v)}x</span>${tag}</div></td>`};
+  $('valBody').innerHTML=D.companies.map(c=>`
+    <tr data-t="${c.ticker}"><td><div class="cocell">${logo(c,28)}<div><div class="co">${c.name}</div><div class="tk">${c.ticker}</div></div></div></td>
+    <td style="color:var(--text2)">${c.peer_label||'–'} <span class="tk">(${c.peer_count||0} şirket${c.sector_pe_n!=null?` · F/K: ${c.sector_pe_n}, PD/DD: ${c.sector_pb_n}`:''})</span></td>
+    ${vc(c.pe,c.sector_pe)}<td>${c.sector_pe?nf(1).format(c.sector_pe)+'x':'–'}</td>
+    ${vc(c.pb,c.sector_pb)}<td>${c.sector_pb?nf(1).format(c.sector_pb)+'x':'–'}</td></tr>`).join('');
+  document.querySelectorAll('#tbody tr,#valBody tr,#bars .row').forEach(el=>el.onclick=()=>{location.hash='#sirket/'+el.dataset.t});
+}
+
+/* ---------- ŞİRKET page ---------- */
+function renderCompany(rows,bm){const D=state.data;const x=rows.find(r=>r.c.ticker===state.sel);const c=x.c;
+  const bmk=D.benchmarks[c.bench],usd=state.cur==='USD',b2=c.bench2&&D.benchmarks[c.bench2]&&D.benchmarks[c.bench2].history?D.benchmarks[c.bench2]:null;
+  $('picker').innerHTML=rows.map(r=>`<button data-t="${r.c.ticker}" aria-pressed="${r.c.ticker===state.sel}">${logo(r.c,26)}${r.c.ticker}</button>`).join('');
+  $('picker').querySelectorAll('button').forEach(b=>b.onclick=()=>{location.hash='#sirket/'+b.dataset.t});
+  // hero
+  const prev=x.h.at(-2)[1],chg=x.last-prev;
+  const y1=sliceRange(x.h,'1Y').map(r=>r[1]),lo=Math.min(...y1),hi=Math.max(...y1),pos=(x.last-lo)/(hi-lo||1)*100;
+  const peText=c.pe?`${nf(1).format(c.pe)}x`:'–',pbText=c.pb?`${nf(1).format(c.pb)}x`:'–';
+  $('hero').innerHTML=`
+    <div class="hero">
+      <div class="hero-id">${logo(c,56)}<div style="min-width:0"><h1>${c.name}</h1>
+        <div class="sub">BIST: ${c.ticker} · ${bmk.name} (${c.bench})</div></div></div>
+      <div class="hero-price num"><div class="px">${money(x.last,false)}</div>
+        <div class="ch ${cls(chg)}">${chg>0?'+':chg<0?'−':''}${usd?'$'+nf(3).format(Math.abs(chg)):nf(2).format(Math.abs(chg))+' TL'} (${pct(x.r['1D'],2)}) bugün</div></div>
+    </div>
+    <div class="stats num">
+      <div class="stat"><div class="lab"><span class="hint-term" data-m="mcap">Piyasa değeri</span></div><div class="v">${money(x.mcap)}</div><div class="s">grubun %${nf(1).format(x.mcap/rows.reduce((s,r)=>s+r.mcap,0)*100)}${ek(nf(1).format(x.mcap/rows.reduce((s,r)=>s+r.mcap,0)*100))}</div></div>
+      <div class="stat"><div class="lab"><span class="hint-term" data-m="pe">F/K</span></div><div class="v">${peText}</div><div class="s">sektör ${c.sector_pe?nf(1).format(c.sector_pe)+'x':'–'}</div></div>
+      <div class="stat"><div class="lab"><span class="hint-term" data-m="pb">PD/DD</span></div><div class="v">${pbText}</div><div class="s">sektör ${c.sector_pb?nf(1).format(c.sector_pb)+'x':'–'}</div></div>
+      <div class="stat"><div class="lab">52 haftalık aralık (kapanış)</div><div class="range52"><i style="left:${pos}%"></i></div>
+        <div class="s">${money(lo,false)} – ${money(hi,false)}</div></div>
+      ${D.nav&&D.nav[c.ticker]&&D.nav[c.ticker].equity?`<div class="stat"><div class="lab"><span class="hint-term" data-m="disc">NAD iskontosu</span></div><div class="v" style="color:var(--down)">%${nf(0).format((1-c.mcap/D.nav[c.ticker].equity)*100)}</div><div class="s">özkaynak ${money(D.nav[c.ticker].equity/(usd?fxAt(c.history.at(-1)[0])||1:1))} · ${fmtDateTR(D.nav[c.ticker].equity_date)}</div></div>`:''}
+      <div class="stat"><div class="lab">Endeksteki büyüklük sırası</div><div class="v">${c.index_rank?c.index_rank+' / '+(bmk.members?bmk.members.length:'?'):'–'}</div><div class="s">${c.bench} içinde, piyasa değerine göre</div></div>
+    </div>`;
+  // price chart
+  let ph,intra=false;
+  if(state.rangeP==='1H'&&c.intraday&&c.intraday.length>1){ph=conv(sliceWeek(c.intraday));intra=true}
+  else ph=sliceRange(x.h,state.rangeP==='1H'?'1H':state.rangeP);
+  lineChart($('pxChart'),[{name:c.ticker,color:css('--s1'),h:ph}],{height:280,area:true,intra,fmt:v=>usd?'$'+nf(v<10?2:1).format(v):nf(v<100?2:0).format(v),tipFmt:v=>money(v,false)});
+  const pch=(ph.at(-1)[1]/ph[0][1]-1)*100,phi=Math.max(...ph.map(r=>r[1])),plo=Math.min(...ph.map(r=>r[1]));
+  $('pxHint').innerHTML=`${intra?'Saatlik':'Günlük kapanış'} · ${usd?'USD':'TL'} · seçili dönemde <span class="${cls(pch)}">${pct(pch)}</span> · en yüksek ${money(phi,false)}, en düşük ${money(plo,false)}`;
+  // comparison: company, sector index, peer index, BIST 100 (+ optional peer lines)
+  const pidx=c.peer_index, peerList=(c.peers||[]).filter(p=>D.peers&&D.peers[p]&&D.peers[p].history&&D.peers[p].history.length>1);
+  if(state.visFor!==c.ticker){state.visFor=c.ticker;state.hidden=new Set(peerList);}
+  const PEERC=['#eda100','#e87ba4','#008300','#e34948','#0a8f9c','#a0522d'];
+  const PEERD=['#c98500','#d55181','#2eaa2e','#e66767','#2bb3c0','#c8794f'];
+  const dark=matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement.dataset.theme!=='light'||document.documentElement.dataset.theme==='dark';
+  const pc=i=>(dark?PEERD:PEERC)[i%6];
+  const norm=s=>{const b=s.h[0]?s.h[0][1]:1;return {...s,h:s.h.map(([d,v])=>[d,v/b*100])}};
+  const base=[
+    {key:c.ticker,name:c.ticker,color:css('--s1'),h:sliceRange(x.h,state.rangeC),w:2},
+    {key:c.bench,name:`${bmk.name} (${c.bench})`,color:css('--s2'),h:sliceRange(conv(bmk.history),state.rangeC),w:2},
+    ...(pidx&&pidx.history.length>1?[{key:'XRAKIP',name:`Rakip endeksi (XRAKIP)`,color:css('--s4'),h:sliceRange(conv(pidx.history),state.rangeC),w:2}]:[]),
+    ...(b2?[{key:c.bench2,name:`${b2.name} (${c.bench2})`,color:css('--s5'),h:sliceRange(conv(b2.history),state.rangeC),w:2}]:[]),
+    {key:'XU100',name:'BIST 100',color:css('--s3'),h:sliceRange(conv(D.benchmarks.XU100.history),state.rangeC),w:2}];
+  const peerSer=peerList.map((p,i)=>({key:p,name:p,color:pc(i),h:sliceRange(conv(D.peers[p].history),state.rangeC),w:1.5,dash:'4 3',peer:true}));
+  const all=[...base,...peerSer].map(norm);
+  const vis=all.filter(s=>!state.hidden.has(s.key));
+  $('cmpTitle').textContent=`${c.name} vs ${pidx?'sektör ve rakipler':'sektör ve piyasa'}`;
+  const NOPEER={ULKER:'Ülker; sektör endeksi, BIST 100 ve sayfanın altındaki Global Benchmark ile karşılaştırılır.',MAKTK:'Borsada doğrudan emsali olmadığı için Makina Takım sektör endeksleriyle karşılaştırılır.'};
+  $('cmpHint').textContent=`Dönem başı = 100 · ${usd?'USD bazında':'TL bazında'} · çizgileri açıp kapatmak için tıklayın`+(!pidx&&NOPEER[c.ticker]?' · '+NOPEER[c.ticker]:'');
+  const mem=bmk.members||[],pm=pidx?pidx.members:[];
+  const fxNow=usd?(fxAt(x.h.at(-1)[0].slice(0,10))||1):1;
+  const grps=pidx&&pidx.groups?Object.entries(pidx.groups):[];
+  const grpNote=grps.map(([g,ms])=>`<p class="gnote"><b>${g}:</b> ${ms.join(', ')} aynı gruba ait olduğu için endekste tek şirket gibi sayılır; ${ms.length} şirketin toplam ağırlığı en fazla %${Math.round(pidx.cap*100)} ile sınırlıdır. Grup içinde ağırlık piyasa değerine göre bölünür. Bu yüzden diğer şirketlerin payı artar.</p>`).join('');
+  const popIcon=`<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4M8 4.8v.1" stroke-linecap="round"/></svg>`;
+  $('infoWrap').innerHTML=`<div class="info" id="info"><button class="info-btn" aria-expanded="false" aria-controls="pop">${popIcon}${c.bench} endeksindeki şirketler · ${mem.length}</button>
+    <div class="pop" id="pop" role="dialog" aria-label="${bmk.name} bileşenleri"><h3>${bmk.name} (${c.bench})</h3>
+      <p>${mem.length} şirket · piyasa değerine göre sıralı · ${c.ticker} vurgulu</p>
+      <ol>${mem.map((m,i)=>`<li class="${m[0]===c.ticker?'me':''}" title="${m[1]} · ${money(m[2]/fxNow)}"><span>${i+1}</span><b>${m[0]}</b><em>${m[1]}</em></li>`).join('')}</ol></div></div>`+
+    (b2&&b2.members?`<div class="info" id="infoB2"><button class="info-btn" aria-expanded="false" aria-controls="popB2">${popIcon}${c.bench2} endeksindeki şirketler · ${b2.members.length}</button>
+    <div class="pop" id="popB2" role="dialog" aria-label="${b2.name} bileşenleri"><h3>${b2.name} (${c.bench2})</h3>
+      <p>${b2.members.length} şirket · piyasa değerine göre sıralı · ${c.ticker} vurgulu</p>
+      <ol>${b2.members.map((m,i)=>`<li class="${m[0]===c.ticker?'me':''}" title="${m[1]} · ${money(m[2]/fxNow)}"><span>${i+1}</span><b>${m[0]}</b><em>${m[1]}</em></li>`).join('')}</ol></div></div>`:'')+
+    (pidx?`<div class="info" id="info2"><button class="info-btn" aria-expanded="false" aria-controls="pop2">${popIcon}Rakip endeksi (XRAKIP) · ${pm.length} şirket</button>
+    <div class="pop" id="pop2" role="dialog" aria-label="Rakip endeksi bileşenleri"><h3>${pidx.name}</h3>
+      <p>Piyasa değeri ağırlıklı, tek şirket en fazla %${Math.round(pidx.cap*100)} · her gün yeniden dengelenir · yüzdeler son hesaplamada kullanılan ağırlıklardır (bir önceki kapanış piyasa değerine göre)</p>
+      ${pm.length===2?`<p class="gnote"><b>İki rakip:</b> Endekste yalnızca 2 şirket olduğu için %${Math.round(pidx.cap*100)} sınırı uygulanamaz (iki şirketin ağırlık toplamı %100 olmak zorunda). Bu yüzden iki rakip eşit, %50/%50 ağırlıkla girer.</p>`:''}${grpNote}<ol class="one">${pm.map((m,i)=>`<li title="${m[1]}"><span>${i+1}</span><b>${m[0]}</b>${m[4]?`<span class="gtag">${m[4]}</span>`:''}<em>${m[1]}</em><u class="num">${money(m[2]/fxNow)} · %${nf(1).format(m[3]*100)}</u></li>`).join('')}</ol></div></div>`:'');
+  document.querySelectorAll('#infoWrap .info').forEach(info=>{const btn=info.querySelector('button');
+    btn.onclick=e=>{e.stopPropagation();document.querySelectorAll('#infoWrap .info').forEach(o=>o!==info&&o.classList.remove('open'));const o=info.classList.toggle('open');btn.setAttribute('aria-expanded',o)}});
+  // legend as toggles
+  const chip=s=>`<button class="lg ${state.hidden.has(s.key)?'off':''} ${s.peer?'peer':''}" data-k="${s.key}" aria-pressed="${!state.hidden.has(s.key)}" title="${s.peer?D.peers[s.key].name:s.name}"><i style="background:${s.color}${s.dash?';background:repeating-linear-gradient(90deg,'+s.color+' 0 4px,transparent 4px 7px)':''}"></i>${s.name}</button>`;
+  const allPeersOn=peerList.every(p=>!state.hidden.has(p));
+  $('cmpLegend').innerHTML=all.filter(s=>!s.peer).map(chip).join('')+(peerList.length?`<span class="lg-sep"></span>`+peerSer.map(chip).join('')+
+    `<button class="lg-all" id="lgAll">${allPeersOn?'Rakipleri gizle':'Tüm rakipleri göster'}</button>`:'');
+  $('cmpLegend').querySelectorAll('.lg').forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(k===c.ticker)return;state.hidden.has(k)?state.hidden.delete(k):state.hidden.add(k);render()});
+  const la=$('lgAll');if(la)la.onclick=()=>{allPeersOn?peerList.forEach(p=>state.hidden.add(p)):peerList.forEach(p=>state.hidden.delete(p));render()};
+  lineChart($('cmpChart'),vis,{height:280,fmt:v=>nf(0).format(v),tipFmt:v=>`${nf(1).format(v)} (${pct(v-100)})`,endLabels:true});
+  // returns table
+  const K=['1D','1M','YTD','1Y'],br=bm[c.bench],xr=bm.XU100,pr=pidx?returns(conv(pidx.history)):null,b2r=b2?bm[c.bench2]:null;
+  const line=(lab,r,color,dash)=>`<tr><td><span style="display:inline-flex;align-items:center;gap:8px"><i style="width:12px;height:3px;border-radius:2px;background:${color};display:inline-block${dash?';background:repeating-linear-gradient(90deg,'+color+' 0 3px,transparent 3px 5px)':''}"></i>${lab}</span></td>${K.map(k=>`<td class="${cls(r[k])}">${pct(r[k])}</td>`).join('')}</tr>`;
+  const diff=(lab,r)=>`<tr><td style="font-weight:600">${lab}</td>${K.map(k=>`<td>${relBadge(x.r[k],r&&r[k]).replace(/<\/?div>/g,'')||'–'}</td>`).join('')}</tr>`;
+  $('cmpBody').innerHTML=line(c.ticker,x.r,css('--s1'))+line(bmk.name,br,css('--s2'))+(pr?line('Rakip endeksi (XRAKIP)',pr,css('--s4')):'')+(b2r?line(b2.name,b2r,css('--s5')):'')+line('BIST 100',xr,css('--s3'))+
+    peerSer.filter(s=>!state.hidden.has(s.key)).map((s,i)=>{const pl=D.peers[s.key].history.at(-1)[0],old=pl<c.history.at(-1)[0];return line(`${s.key} · ${D.peers[s.key].name}${old?` <span class="asof">(son işlem ${fmtDateTR(pl)})</span>`:''}`,returns(conv(D.peers[s.key].history)),s.color,true)}).join('')+
+    diff('Fark (sektöre göre)',br)+(b2r?diff(`Fark (${b2.name} endeksine göre)`,b2r):'')+(pr?diff('Fark (rakiplere göre)',pr):'');
+  // peer market cap bars (hidden for companies without a peer set)
+  $('mcapCard').hidden=!peerList.length;
+  const mrows=[{t:c.ticker,name:c.name,mcap:c.mcap,h:c.history,me:true},...peerList.map(p=>({t:p,name:D.peers[p].name,mcap:D.peers[p].mcap,h:D.peers[p].history}))]
+    .filter(r=>r.mcap).map(r=>({...r,mcap:r.mcap/fxNow,ytd:returns(conv(r.h))['YTD']})).sort((a,b)=>b.mcap-a.mcap);
+  const mmax=Math.max(...mrows.map(r=>r.mcap));
+  $('mcapHint').textContent=`${c.ticker} ve ${peerList.length} rakibi · güncel piyasa değeri (${usd?'USD':'TL'}) · sağda hisse fiyatının yılbaşından beri değişimi`;
+  $('mcapBars').innerHTML=mrows.map(r=>`<div class="row ${r.me?'me':''}" title="${r.name}"><div class="co">${r.t}</div>
+    <div class="track"><div class="fill" style="width:${Math.max(r.mcap/mmax*82,0.6)}%"></div><span class="lbl">${money(r.mcap)}</span></div>
+    <div class="v ${cls(r.ytd)}">${pct(r.ytd)}</div></div>`).join('');
+  // NAV discount (GSYO only)
+  if(D.nav&&D.nav[c.ticker]&&D.nav[c.ticker].equity){$('navSec').hidden=false;renderNav(c,x,D.nav)}else $('navSec').hidden=true;
+  // global benchmark (ULKER only)
+  const G=D.global;
+  if(c.ticker==='ULKER'&&G&&G.peers&&G.peers.length){$('globalSec').hidden=false;renderGlobal(c,x,bm,G)}else $('globalSec').hidden=true;
+}
+
+/* ---------- NAV discount ---------- */
+// equity applies from the day the statement was published on KAP (equity_effective); period end only as a fallback
+function effLog(n){const eff=n.equity_effective||{},o={};for(const [k,v] of Object.entries(n.equity_log||{}))o[eff[k]||k]=v;return o}
+function eqAt(logd){const ks=Object.keys(logd).sort();return d=>{let v=null;for(const k of ks){if(k<=d)v=logd[k];else break}return v}}
+function discHist(hist,shares,logd){const at=eqAt(logd);return hist.map(([d,p])=>{const e=at(d);return e?[d,(1-p*shares/e)*100]:null}).filter(Boolean)}
+const NAV_NAMES={ISGSY:'İş Girişim',BULGS:'Bulls Girişim',HDFGS:'Hedef Girişim',VERTU:'Verusatürk Girişim'};
+function renderNav(c,x,NAV){const D=state.data,n=NAV[c.ticker],usd=state.cur==='USD',fxN=usd?(fxAt(c.history.at(-1)[0])||1):1;
+  const disc=(1-c.mcap/n.equity)*100;
+  const dh=discHist(c.history,c.shares,effLog(n));
+  const at=makeLookup(dh),last=dh.at(-1),d1m=at(baseDate(last[0],'1M')),dytd=at(baseDate(last[0],'YTD'));
+  $('navPct').textContent='%'+nf(0).format(disc);
+  const chg=(v,lab)=>v==null?'':`<span class="${cls(v-disc)}">${v-disc>=0?'▼ azaldı':'▲ arttı'} ${nf(1).format(Math.abs(disc-v))} puan</span> ${lab}`;
+  const d0=dytd!=null?null:dh[0];
+  $('navFoot').innerHTML=[chg(d1m,'son 1 ayda'),dytd!=null?chg(dytd,'yılbaşından beri'):(d0&&d0[0]<last[0]?chg(d0[1],`seri başından (${fmtDateTR(d0[0])}) beri`):'')].filter(Boolean).join(' · ');
+  const sh=c.history.at(-1)[1];
+  $('navParts').innerHTML=`
+    <div>Hisse fiyatı × hisse adedi<small>${money(sh/fxN,false)} × ${nf(0).format(c.shares/1e6)} mn adet</small></div><div>${money(c.mcap/fxN)}<small>piyasa değeri, canlı</small></div>
+    <div>Bilanço özkaynağı<small>${fmtDateTR(n.equity_date)} tarihli finansal tablo</small></div><div>${money(n.equity/fxN)}<small>= net aktif değer</small></div>
+    <div class="tot">Fark<small>özkaynak ile piyasa değeri arasındaki fark</small></div><div class="tot">${money((n.equity-c.mcap)/fxN)}<small>özkaynağın %${nf(0).format(disc)}${ek(nf(0).format(disc))}</small></div>`;
+  // chart
+  const peers=[]; // peer discount histories are unreliable (capital increases change share counts); table below shows current values only
+  if(state.nvhidden===null)state.nvhidden=new Set(peers);
+  const PC=['#eda100','#e87ba4','#008300','#e34948','#0a8f9c'];
+  const ser=[{key:c.ticker,name:c.ticker,color:css('--s1'),h:sliceRange(dh,state.rangeNV),w:2.2},
+    ...peers.map((t,i)=>({key:t,name:t,color:PC[i%5],h:sliceRange(discHist(D.peers[t].history,NAV[t].shares,NAV[t].equity_log),state.rangeNV),w:1.5,dash:'4 3',peer:true}))].filter(s=>s.h.length>1);
+  const vis=ser.filter(s=>!state.nvhidden.has(s.key));
+  const allOn=peers.every(p=>!state.nvhidden.has(p));
+  $('navLegend').innerHTML=ser.map(s=>`<button class="lg ${state.nvhidden.has(s.key)?'off':''} ${s.peer?'peer':''}" data-k="${s.key}" aria-pressed="${!state.nvhidden.has(s.key)}" title="${s.peer?NAV[s.key].name:c.name}"><i style="background:${s.color}${s.dash?';background:repeating-linear-gradient(90deg,'+s.color+' 0 4px,transparent 4px 7px)':''}"></i>${s.name}</button>`).join('')+
+    (peers.length?`<button class="lg-all" id="nvAll">${allOn?'Emsalleri gizle':'Emsalleri göster'}</button>`:'');
+  $('navLegend').querySelectorAll('.lg').forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(k===c.ticker)return;state.nvhidden.has(k)?state.nvhidden.delete(k):state.nvhidden.add(k);render()});
+  if($('nvAll'))$('nvAll').onclick=()=>{allOn?peers.forEach(p=>state.nvhidden.add(p)):peers.forEach(p=>state.nvhidden.delete(p));render()};
+  lineChart($('navChart'),vis.length?vis:ser.slice(0,1),{height:260,fmt:v=>'%'+nf(0).format(v),tipFmt:v=>'%'+nf(1).format(v)+' iskonto',endLabels:true});
+  const dates=Object.keys(n.equity_log).sort(),eff=n.equity_effective||{};
+  $('navHint').innerHTML=`Günlük piyasa değeri / o gün kamuya açıklanmış son bilanço özkaynağı · seri ${dh.length?fmtDateTR(dh[0][0]):'–'} tarihinde başlar (ilk bilançonun geçerli olduğu gün) · bilançolar: ${dates.map(d=>`${fmtDateTR(d)}${eff[d]?` (geçerli: ${fmtDateTR(eff[d])})`:''}`).join(', ')} · yüksek = daha fazla iskonto`;
+  // peer table
+  const rows=Object.keys(NAV).filter(t=>NAV[t].equity).map(t=>{const m=NAV[t];const mc=t===c.ticker?c.mcap:(D.peers[t]&&D.peers[t].mcap)||m.mcap;return {t,name:t===c.ticker?c.name:(NAV_NAMES[t]||m.name),mcap:mc,eq:m.equity,eqd:m.equity_date,disc:(1-mc/m.equity)*100,me:t===c.ticker,logoid:t===c.ticker?c.logoid:(D.peers[t]||{}).logoid}}).sort((a,b)=>b.disc-a.disc);
+  const medv=median(rows.filter(r=>!r.me).map(r=>r.disc));
+  $('navPeers').innerHTML=rows.map(r=>`<tr class="${r.me?'me':''}" style="${r.me?'background:var(--surface2)':''}"><td><div class="cocell">${logo({ticker:r.t,logoid:r.logoid},24)}<div><div class="co">${r.name}</div><div class="tk">${r.t}</div></div></div></td><td>${money(r.mcap/fxN)}</td><td>${money(r.eq/fxN)}${r.eqd?`<div class="asof">${fmtDateTR(r.eqd)}</div>`:''}</td><td>${nf(2).format(r.mcap/r.eq)}x</td><td style="font-weight:600;color:var(--down)">%${nf(0).format(r.disc)}</td><td><div class="dbar"><i style="width:${Math.max(0,Math.min(100,r.disc))}%"></i></div></td></tr>`).join('')+
+    (medv!=null?`<tr><td style="font-weight:600">Emsal medyanı</td><td></td><td></td><td></td><td style="font-weight:600">%${nf(0).format(medv)}</td><td></td></tr>`:'');
+}
+
+/* ---------- Global benchmark ---------- */
+function toUSD(hist){return hist.map(([d,v])=>{const f=fxAt(d.slice(0,10));return [d,f?v/f:null]}).filter(r=>r[1]!=null)}
+function renderGlobal(c,x,bm,G){const D=state.data;
+  // common end date: BIST closes before the US, so compare everything as of the latest day all series have
+  const lastOf=h=>h&&h.length?h.at(-1)[0].slice(0,10):'9999';
+  const SEC=['FTXG','SX3P'].filter(k=>G.indices[k]&&G.indices[k].history&&G.indices[k].history.length>1);
+  const usdOf=ix=>ix.history_usd||ix.history;
+  const ce=[lastOf(c.history),lastOf(G.index.history),lastOf(G.indices['^GSPC'].history),...SEC.map(k=>lastOf(usdOf(G.indices[k]))),...G.peers.map(p=>lastOf(p.history_usd))].sort()[0];
+  const cu=h=>cutTo(h,ce);
+  const behind=ce<lastOf(c.history);
+  $('glHint').innerHTML=`Dönem başı = 100 · tüm çizgiler USD · karşılaştırma tarihi ${fmtDateTR(ce)}${behind?' <span class="asof">(ABD/Avrupa kapanışı Türkiye\'den sonra geldiği için tüm seriler ortak son güne göre)</span>':''}`;
+  if(state.glhidden===null)state.glhidden=new Set(G.peers.map(p=>p.t));
+  const K=['1M','YTD','1Y'];
+  const heatCls=v=>{if(v==null)return '';const a=Math.abs(v);const lvl=a<3?1:a<10?2:3;return (v>=0?'u':'d')+lvl};
+  const hcell=(r,b)=>K.map(k=>{const v=r[k]!=null&&b[k]!=null?r[k]-b[k]:null;return `<td class="h ${heatCls(v)}"><span>${v==null?'–':(v>=0?'▲ ':'▼ ')+pp(v)}</span></td>`}).join('');
+  const sector=state.heatMode==='sektor';
+  const ulTL=returns(cu(c.history)),ulB=returns(cu(D.benchmarks[sector?c.bench:'XU100'].history));
+  const prow=G.peers.map(p=>{
+    if(!sector){const ix=G.indices[p.bench];return {p,r:returns(cu(p.history)),b:returns(cu(ix.history)),lab:ix.name,note:p.bench_note,usd:false}}
+    const ix=G.indices[p.sector];if(!ix)return {p,r:{},b:{},lab:'–'};
+    const same=ix.ccy===p.ccy;   // compare in the same currency; CHF stocks vs the EUR index -> both in USD
+    return {p,r:returns(cu(same?p.history:p.history_usd)),b:returns(cu(same?ix.history:usdOf(ix))),lab:ix.short||ix.name,full:ix.name,usd:!same}});
+  const ixCell=x=>`<td style="color:var(--text2)" title="${x.full||x.note||x.lab}">${x.lab}${x.note?'<div class="asof">S&amp;P 500 üyesi değil</div>':''}${x.usd?'<div class="asof">USD bazında</div>':''}</td>`;
+  $('heatTitle').textContent=sector?'Her şirket kendi sektörüne göre':'Her şirket kendi pazarına göre';
+  $('heatHint').innerHTML=(sector?
+    'Hücre = şirket getirisi − gıda ve içecek sektör endeksinin getirisi (puan). Türkiye: BIST Gıda İçecek · ABD: ABD gıda ve içecek fonu · Avrupa: STOXX Europe 600 Gıda ve İçecek. Nestlé ve Lindt (CHF) ile Avrupa endeksi (EUR) farklı para biriminde olduğu için ikisi de USD\'ye çevrilerek karşılaştırılır. Yeşil = sektörünü geçiyor, kırmızı = geride.':
+    'Hücre = şirket getirisi − kendi borsasının ana endeksinin getirisi (puan, yerel para birimi). Yeşil = pazarını geçiyor, kırmızı = geride. Campbell\'s 22.06.2026\'da S&amp;P 500\'den çıktı; ABD pazarı ölçüsü olarak S&amp;P 500 ile karşılaştırılmaya devam ediyor.')+
+    ' Bir sütunda hücrelerin çoğu aynı renkteyse hareket tek şirkete özgü değil, geneline yayılmış olabilir.';
+  $('heatBody').innerHTML=
+    `<tr class="me"><td><div class="cocell">${logo(c,24)}<div><div class="co">Ülker</div><div class="tk">ULKER · Türkiye</div></div></div></td><td style="color:var(--text2)">${sector?'BIST Gıda İçecek':'BIST 100'}</td>${hcell(ulTL,ulB)}</tr>`+
+    prow.map((x,i)=>`<tr class="${i===0?'sep':''}"><td><div class="cocell">${logo({ticker:x.p.t,logoid:x.p.logoid},24)}<div><div class="co">${x.p.name}</div><div class="tk">${x.p.t} · ${x.p.country}</div></div></div></td>${ixCell(x)}${hcell(x.r,x.b)}</tr>`).join('');
+  const summ=K.map(k=>{const n=prow.filter(({r,b})=>r[k]!=null&&b[k]!=null&&r[k]<b[k]).length;return [k,n]});
+  const lab={'1M':'son 1 ayda','YTD':'yılbaşından beri','1Y':'son 1 yılda'};
+  $('heatSummary').innerHTML='<b>Özet:</b> '+summ.map(([k,n])=>`${lab[k]} <b>${n} / ${G.peers.length}</b> global şirket ${sector?'kendi sektör endeksinin':'kendi pazar endeksinin'} gerisinde`).join(' · ')+`. <span class="asof">Tüm satırlar ${fmtDateTR(ce)} kapanışına göre.</span>`;
+  // USD chart
+  const GC=['#eda100','#e87ba4','#008300','#e34948','#0a8f9c','#a0522d','#7b5cd6','#5a6b7a'];
+  const ser=[{key:'ULKER',name:'ULKER (USD)',color:css('--s1'),h:sliceRange(cu(toUSD(c.history)),state.rangeGL),w:2.2},
+    {key:'XGLOBAL',name:'Global rakip endeksi (XGLOBAL)',color:css('--s4'),h:sliceRange(cu(G.index.history),state.rangeGL),w:2.2},
+    ...SEC.map(k=>({key:k,lbl:k,name:G.indices[k].name+(G.indices[k].ccy!=='USD'?' · USD':''),color:css(k==='FTXG'?'--s2':'--s5'),h:sliceRange(cu(usdOf(G.indices[k])),state.rangeGL),w:2})),
+    {key:'^GSPC',lbl:'S&P 500',name:'S&P 500',color:css('--s3'),h:sliceRange(cu(G.indices['^GSPC'].history),state.rangeGL),w:2},
+    ...G.peers.map((p,i)=>({key:p.t,name:p.t,color:GC[i%8],h:sliceRange(cu(p.history_usd),state.rangeGL),w:1.5,dash:'4 3',peer:true}))]
+    .map(s=>{const b=s.h[0]?s.h[0][1]:1;return {...s,h:s.h.map(([d,v])=>[d,v/b*100])}});
+  const vis=ser.filter(s=>!state.glhidden.has(s.key));
+  const allOn=G.peers.every(p=>!state.glhidden.has(p.t));
+  const chip=s=>`<button class="lg ${state.glhidden.has(s.key)?'off':''} ${s.peer?'peer':''}" data-k="${s.key}" aria-pressed="${!state.glhidden.has(s.key)}" title="${s.peer?G.peers.find(p=>p.t===s.key).name:s.name}"><i style="background:${s.color}${s.dash?';background:repeating-linear-gradient(90deg,'+s.color+' 0 4px,transparent 4px 7px)':''}"></i>${s.name}</button>`;
+  $('glLegend').innerHTML=ser.filter(s=>!s.peer).map(chip).join('')+'<span class="lg-sep"></span>'+ser.filter(s=>s.peer).map(chip).join('')+`<button class="lg-all" id="glAll">${allOn?'Rakipleri gizle':'Tüm rakipleri göster'}</button>`;
+  $('glLegend').querySelectorAll('.lg').forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(k==='ULKER')return;state.glhidden.has(k)?state.glhidden.delete(k):state.glhidden.add(k);render()});
+  $('glAll').onclick=()=>{allOn?G.peers.forEach(p=>state.glhidden.add(p.t)):G.peers.forEach(p=>state.glhidden.delete(p.t));render()};
+  const popIcon=`<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4M8 4.8v.1" stroke-linecap="round"/></svg>`;
+  const gm=G.index.members,ours=new Set(G.peers.map(p=>p.t));
+  const secPop=k=>{const ix=G.indices[k];const hs=ix.holdings||[];
+    return `<div class="info" id="info_${k}"><button class="info-btn" aria-expanded="false" aria-controls="pop_${k}">${popIcon}${ix.short||k} içeriği · ${ix.n||hs.length} şirket</button>
+    <div class="pop" id="pop_${k}" role="dialog" aria-label="${ix.name} içeriği"><h3>${ix.name}</h3><p>${ix.desc||''}</p>
+      <p>En büyük ${hs.length} şirket ve ağırlıkları · ${fmtDateTR(ix.as_of)} itibarıyla (${ix.source}) · liste elle güncellenir. Vurgulananlar Ülker'in global emsal setinde.</p>
+      <ol class="one">${hs.map((m,i)=>`<li class="${ours.has(m[0])?'me':''}" title="${m[1]}"><span>${i+1}</span><b>${m[0]}</b><em>${m[1]}</em><u class="num">%${nf(1).format(m[2])}</u></li>`).join('')}</ol></div></div>`};
+  $('glInfo').innerHTML=`<div class="info" id="info3"><button class="info-btn" aria-expanded="false" aria-controls="pop3">${popIcon}XGLOBAL bileşenleri ve ağırlıkları · ${gm.length} şirket</button>
+    <div class="pop" id="pop3" role="dialog" aria-label="XGLOBAL bileşenleri"><h3>Global rakip endeksi (XGLOBAL)</h3>
+      <p>USD bazında, piyasa değeri ağırlıklı, tek şirket en fazla %${Math.round(G.index.cap*100)} · her gün yeniden dengelenir · yüzdeler son hesaplamada kullanılan ağırlıklardır (bir önceki kapanış piyasa değerine göre)</p>
+      <ol class="one">${gm.map((m,i)=>`<li title="${m[1]}"><span>${i+1}</span><b>${m[0]}</b><em>${m[1]}</em><u class="num">$${nf(0).format(m[2]/1e9)} mlr · %${nf(1).format(m[3]*100)}</u></li>`).join('')}</ol></div></div>`+SEC.map(secPop).join('');
+  $('glInfo').querySelectorAll('.info').forEach(info=>{const btn=info.querySelector('button');
+    btn.onclick=e=>{e.stopPropagation();$('glInfo').querySelectorAll('.info').forEach(o=>o!==info&&o.classList.remove('open'));const o=info.classList.toggle('open');btn.setAttribute('aria-expanded',o)}});
+  lineChart($('glChart'),vis.length?vis:ser.slice(0,1),{height:300,fmt:v=>nf(0).format(v),tipFmt:v=>`${nf(1).format(v)} (${pct(v-100)})`,endLabels:true});
+  const KK=['1D','1M','YTD','1Y'];
+  const rowOf=s=>s.key==='ULKER'?returns(cu(toUSD(c.history))):s.key==='XGLOBAL'?returns(cu(G.index.history)):s.peer?returns(cu(G.peers.find(p=>p.t===s.key).history_usd)):returns(cu(usdOf(G.indices[s.key])));
+  $('glBody').innerHTML=vis.map(s=>`<tr><td><span style="display:inline-flex;align-items:center;gap:8px"><i style="width:12px;height:3px;border-radius:2px;background:${s.color};display:inline-block${s.dash?';background:repeating-linear-gradient(90deg,'+s.color+' 0 3px,transparent 3px 5px)':''}"></i>${s.peer?s.key+' · '+G.peers.find(p=>p.t===s.key).name:s.name}</span></td>${KK.map(k=>`<td class="${cls(rowOf(s)[k])}">${pct(rowOf(s)[k])}</td>`).join('')}</tr>`).join('')+
+    (state.glhidden.has('XGLOBAL')?'':`<tr><td style="font-weight:600">Fark (ULKER − XGLOBAL)</td>${KK.map(k=>{const a=returns(cu(toUSD(c.history)))[k],b=returns(cu(G.index.history))[k];return `<td>${relBadge(a,b).replace(/<\/?div>/g,'')||'–'}</td>`}).join('')}</tr>`);
+}
+
+
+/* ---------- MAKRO page ---------- */
+const MXC={USDTRY:['#2a78d6','#3987e5'],EURTRY:['#4a3aa7','#9085e9'],GBPTRY:['#0a8f9c','#2bb3c0'],COCOA:['#8b4a2b','#c8794f'],
+  PALM:['#5f8a1f','#8fb339'],BRENT:['#e34948','#e66767'],WHEAT:['#eb6834','#d95926'],GOLD:['#c99400','#d9a72a']};
+const MXL={USDTRY:'TL',EURTRY:'EUR',GBPTRY:'GBP',COCOA:'Kakao',PALM:'Palm',BRENT:'Brent',WHEAT:'Buğday',GOLD:'Altın'};
+function isDark(){return document.documentElement.dataset.theme==='dark'||(matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement.dataset.theme!=='light')}
+function mxColor(k){const c=MXC[k]||['#5a6b7a','#8a9aa8'];return isDark()?c[1]:c[0]}
+function mxFmt(m,v,extra=0){if(v==null||isNaN(v))return '–';return nf((m.dec??2)+extra).format(v)}
+function mxVal(m,v,extra=0){return mxFmt(m,v,extra)+(m.unit==='TL'?' TL':' $')}
+function renderMacro(){const D=state.data,M=(D.macro&&D.macro.items)||[];
+  if(!M.length){$('mxKpis').innerHTML='';$('mxBody').innerHTML='<tr><td colspan="6" style="color:var(--muted)">Makro veriler bir sonraki güncellemede gelecek.</td></tr>';
+    ['mxPxChart','mxIxChart','mxPicker','mxLegend','mxIxBody'].forEach(id=>$(id).innerHTML='');return}
+  const dd=m=>m.unit==='TL'?2:1;   // FX moves are small: daily change with 2 decimals
+  const latest=M.reduce((a,m)=>m.history.at(-1)[0]>a?m.history.at(-1)[0]:a,'0');
+  const asof=m=>{const d=m.history.at(-1)[0];return d<latest?` <span class="asof">(son işlem ${fmtDateTR(d)})</span>`:''};
+  const rx=h=>{const r=returns(h),at=makeLookup(h),last=h.at(-1);for(const k of ['3Y','5Y']){const b=at(baseDate(last[0],k));r[k]=b?(last[1]/b-1)*100:null}return r};
+  const R=Object.fromEntries(M.map(m=>[m.k,rx(m.history)]));
+  const pick=k=>{state.mxSel=k;render();$('mxPriceCard').scrollIntoView({behavior:'smooth',block:'start'})};
+  $('mxKpis').innerHTML=M.map(m=>{const r=R[m.k];return `<div class="card kpi pick ${m.k===state.mxSel?'on':''}" data-k="${m.k}" role="button" tabindex="0" aria-pressed="${m.k===state.mxSel}" title="Grafikte göster"><div class="lab">${m.name}${m.unit!=='TL'?` · <span class="asof">${m.unit}</span>`:''}</div>
+    <div class="val num">${mxFmt(m,m.last)}<small>${m.unit==='TL'?'TL':'$'}</small></div>
+    <div class="foot num"><span class="${cls(r['1D'])}">${pct(r['1D'],dd(m))}</span> bugün · <span class="${cls(r['YTD'])}">${pct(r['YTD'])}</span> YB</div></div>`}).join('');
+  $('mxKpis').querySelectorAll('.kpi').forEach(el=>{el.onclick=()=>pick(el.dataset.k);el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(el.dataset.k)}}});
+  const cell=v=>`<td><div class="ret ${cls(v)}">${pct(v)}</div></td>`;
+  $('mxBody').innerHTML=M.map(m=>{const r=R[m.k];return `<tr data-k="${m.k}" class="${m.k===state.mxSel?'on':''}"><td><div class="cocell"><span class="logo" style="--s:28px;background:${mxColor(m.k)};color:#fff;font-size:10px" aria-hidden="true">${MXL[m.k].slice(0,3).toUpperCase()}</span><div><div class="co">${m.name}</div><div class="tk">${m.unit}</div></div></div></td>
+    <td>${mxFmt(m,m.last)}${asof(m)}</td><td><div class="ret ${cls(r['1D'])}">${pct(r['1D'],dd(m))}</div></td>${cell(r['1M'])}${cell(r['YTD'])}${cell(r['1Y'])}${cell(r['3Y'])}${cell(r['5Y'])}</tr>`}).join('');
+  $('mxBody').querySelectorAll('tr').forEach(tr=>tr.onclick=()=>pick(tr.dataset.k));
+  // price chart: one indicator at a time
+  const sel=M.find(m=>m.k===state.mxSel)||M[0];state.mxSel=sel.k;
+  $('mxPicker').innerHTML=M.map(m=>`<button data-k="${m.k}" aria-pressed="${m.k===sel.k}"><i style="background:${mxColor(m.k)}"></i>${m.name}</button>`).join('');
+  $('mxPicker').querySelectorAll('button').forEach(b=>b.onclick=()=>{state.mxSel=b.dataset.k;render()});
+  const ph=sliceRange(sel.history,state.rangeMP);
+  $('mxPxTitle').textContent=`${sel.name} · ${sel.unit}`;
+  lineChart($('mxPxChart'),[{name:sel.name,color:mxColor(sel.k),h:ph}],{height:280,area:true,fmt:v=>nf(sel.unit==='TL'?2:(v<1000&&sel.dec>0?1:0)).format(v),tipFmt:v=>`${mxFmt(sel,v,sel.unit==='TL'?2:0)} ${sel.unit}`});
+  const pch=(ph.at(-1)[1]/ph[0][1]-1)*100,phi=Math.max(...ph.map(r=>r[1])),plo=Math.min(...ph.map(r=>r[1]));
+  $('mxPxHint').innerHTML=`Günlük kapanış · seçili dönemde <span class="${cls(pch)}">${pct(pch)}</span> · en yüksek ${mxFmt(sel,phi)}, en düşük ${mxFmt(sel,plo)} ${sel.unit} · kaynak: ${sel.src}`;
+  // USD-based index: every line = the item's value in USD, start of period = 100
+  const usdH=m=>m.history_usd||m.history;
+  const ser=M.map(m=>({key:m.k,lbl:MXL[m.k],name:m.k==='USDTRY'?'Türk lirası (1 TL, USD)':m.k==='EURTRY'?'Euro (EUR/USD)':m.k==='GBPTRY'?'Sterlin (GBP/USD)':m.usd_name,color:mxColor(m.k),h:sliceRange(usdH(m),state.rangeMI),w:2}))
+    .map(s=>{const b=s.h[0]?s.h[0][1]:1;return {...s,h:s.h.map(([d,v])=>[d,v/b*100])}});
+  const vis=ser.filter(s=>!state.mxhidden.has(s.key));
+  const allOn=ser.every(s=>!state.mxhidden.has(s.key));
+  $('mxLegend').innerHTML=ser.map(s=>`<button class="lg ${state.mxhidden.has(s.key)?'off':''}" data-k="${s.key}" aria-pressed="${!state.mxhidden.has(s.key)}"><i style="background:${s.color}"></i>${s.name}</button>`).join('')+
+    `<button class="lg-all" id="mxAll">${allOn?'Tümünü gizle':'Tümünü göster'}</button>`;
+  $('mxLegend').querySelectorAll('.lg').forEach(b=>b.onclick=()=>{const k=b.dataset.k;state.mxhidden.has(k)?state.mxhidden.delete(k):state.mxhidden.add(k);render()});
+  $('mxAll').onclick=()=>{allOn?ser.forEach(s=>state.mxhidden.add(s.key)):state.mxhidden.clear();render()};
+  $('mxIxHint').textContent='Dönem başı = 100 · tümü USD bazında · TL çizgisi 1 TL\'nin dolar değeridir (düşüş = TL\'nin dolara karşı değer kaybı) · çizgileri açıp kapatmak için tıklayın';
+  if(vis.length)lineChart($('mxIxChart'),vis,{height:300,fmt:v=>nf(0).format(v),tipFmt:v=>`${nf(1).format(v)} (${pct(v-100)})`,endLabels:true});
+  else $('mxIxChart').innerHTML='<div class="chart-empty">Tüm çizgiler gizli. Göstermek için yukarıdaki kutucuklardan en az birine tıklayın.</div>';
+  const KK=['1D','1M','YTD','1Y','3Y','5Y'];
+  $('mxIxBody').innerHTML=vis.map(s=>{const m=M.find(x=>x.k===s.key),r=rx(usdH(m));
+    return `<tr><td><span style="display:inline-flex;align-items:center;gap:8px"><i style="width:12px;height:3px;border-radius:2px;background:${s.color};display:inline-block"></i>${s.name}</span></td>${KK.map(k=>`<td class="${cls(r[k])}">${pct(r[k],k==='1D'&&m.unit==='TL'?2:1)}</td>`).join('')}</tr>`}).join('');
+}
+function renderMacroNote(){const el=$('macroNote'),show=state.page==='makro';el.hidden=!show;
+  document.querySelectorAll('#notesBody .nt-stock').forEach(p=>p.hidden=show);if(!show)return;
+  const M=(state.data.macro&&state.data.macro.items)||[];
+  el.innerHTML=`<p><b>Makro göstergeler · kaynaklar:</b> ${M.map(m=>`${m.name}: ${m.src}`).join(' · ')}.</p>
+  <p><b>Yöntem:</b> Getiriler günlük kapanışlardan hesaplanır (1 Ay: bir ay önceki aynı günün kapanışı, YB: geçen yılın son kapanışı, 1/3/5 Yıl: o kadar yıl önceki aynı günün kapanışı; makro serileri 5 yıl geriye gider). Emtialar en yakın vadeli kontrattır; vade geçişlerinde fiyatta küçük sıçramalar görülebilir. Yurt dışı piyasalar Borsa İstanbul kapandıktan sonra da işlem gördüğü için gün içinde "bugün" değişimi o anki fiyata göredir. USD bazında karşılaştırmada her gösterge dolar cinsinden değerine çevrilir: TL için 1 TL'nin dolar değeri (1 / USD/TRY), euro ve sterlin için EUR/USD ve GBP/USD, emtialar zaten dolar cinsindendir. Veriler yaklaşık 15 dakika gecikmelidir; hafta içi 10:20–18:50 arasında yarım saatte bir güncellenir.</p>`;}
+
+/* ---------- SVG line chart ---------- */
+function lineChart(el,series,o){
+  const W=Math.max(280,el.clientWidth),H=o.height,m={t:10,r:o.endLabels?52:12,b:26,l:o.l||66};
+  const all=series.flatMap(s=>s.h.map(r=>r[1]));let lo=Math.min(...all),hi=Math.max(...all);const pad=(hi-lo)*0.08||Math.abs(hi)*0.01||1;lo-=pad;hi+=pad;
+  const keys=series[0].h.map(r=>r[0]);const idx=new Map(keys.map((k,i)=>[k,i]));
+  const t0=Date.parse(keys[0]),t1=Date.parse(keys.at(-1));
+  const X=o.intra?(k=>m.l+(idx.get(k)??0)/((keys.length-1)||1)*(W-m.l-m.r)):(k=>m.l+(Date.parse(k)-t0)/((t1-t0)||1)*(W-m.l-m.r));
+  const Y=v=>m.t+(hi-v)/(hi-lo)*(H-m.t-m.b);
+  let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${series.map(s=>s.name).join(', ')} grafiği">`;
+  for(const t of niceTicks(lo,hi,4)){s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="${css('--grid')}"/><text x="${m.l-8}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="${css('--muted')}">${o.fmt(t)}</text>`}
+  // x labels
+  const labs=[];let prev='';
+  if(o.intra){for(const k of keys){const d=k.slice(0,10);if(d!==prev){labs.push([k,`${DAYS[new Date(d+'T12:00:00Z').getUTCDay()]} ${+d.slice(8,10)}`]);prev=d}}}
+  else{const span=(t1-t0)/864e5;
+    if(span<=45){for(const k of keys){const wk=Math.floor(Date.parse(k)/6048e5);if(wk!==prev){labs.push([k,`${+k.slice(8,10)} ${MN[+k.slice(5,7)-1]}`]);prev=wk}}}
+    else if(span>540){for(const k of keys){const q=k.slice(0,4)+(k.slice(5,7)<'07'?'a':'b');if(q!==prev){labs.push([k,q.endsWith('a')?k.slice(0,4):'Tem']);prev=q}}   // multi-year: year at January, "Tem" mid-year
+      if(labs.length>Math.floor((W-m.l)/64)){const y=labs.filter(l=>l[1]!=='Tem');labs.length=0;labs.push(...y)}}   // narrow chart: years only
+    else for(const k of keys){const mo=k.slice(0,7);if(mo!==prev){labs.push([k,MN[+k.slice(5,7)-1]+(k.slice(5,7)==='01'?" '"+k.slice(2,4):'')]);prev=mo}}}
+  const step=Math.ceil(labs.length/Math.max(2,Math.floor((W-m.l)/64)));
+  labs.forEach(([k,l],i)=>{if(i%step)return;const x=X(k);if(x<m.l+14&&i===0&&labs.length>2&&!o.intra)return;s+=`<text x="${Math.min(x,W-m.r-10)}" y="${H-6}" font-size="11" text-anchor="middle" fill="${css('--muted')}">${l}</text>`});
+  for(const se of series){const p=se.h.filter(r=>idx.has(r[0])||!o.intra).map(([k,v],i)=>`${i?'L':'M'}${X(k).toFixed(1)},${Y(v).toFixed(1)}`).join('');
+    if(o.area){const f=se.h[0][0],l=se.h.at(-1)[0];s+=`<path d="${p}L${X(l)},${H-m.b}L${X(f)},${H-m.b}Z" fill="${se.color}" opacity=".09"/>`}
+    s+=`<path d="${p}" fill="none" stroke="${se.color}" stroke-width="${se.w||2}"${se.dash?` stroke-dasharray="${se.dash}"`:''} stroke-linejoin="round" stroke-linecap="round"/>`;}
+  if(o.endLabels){ // short labels at the right end, nudged apart so they don't overlap
+    const ends=series.map(se=>({y:Y(se.h.at(-1)[1]),t:se.lbl||se.key||se.name,c:se.color})).sort((a,b)=>a.y-b.y);
+    for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<12)ends[i].y=ends[i-1].y+12;
+    for(let i=ends.length-1;i>=0;i--){if(ends[i].y>H-m.b-2)ends[i].y=H-m.b-2;if(i<ends.length-1&&ends[i+1].y-ends[i].y<12)ends[i].y=ends[i+1].y-12}
+    for(const e of ends)s+=`<text x="${W-m.r+6}" y="${e.y+4}" font-size="10.5" font-weight="600" fill="${e.c}">${e.t.length>7?e.t.slice(0,7):e.t}</text>`;}
+  s+=`<line class="xh" y1="${m.t}" y2="${H-m.b}" stroke="${css('--muted')}" stroke-dasharray="3 3" opacity="0"/>`;
+  series.forEach((se,i)=>s+=`<circle class="dot${i}" r="4" fill="${se.color}" stroke="${css('--surface')}" stroke-width="2" opacity="0"/>`);
+  s+=`<rect x="${m.l}" y="0" width="${W-m.l-m.r}" height="${H}" fill="transparent"/></svg><div class="tip"></div>`;
+  el.innerHTML=s;
+  const svg=el.querySelector('svg'),tip=el.querySelector('.tip'),xh=el.querySelector('.xh'),looks=series.map(se=>makeLookup(se.h));
+  const xs=keys.map(X);
+  const move=ev=>{const r=svg.getBoundingClientRect(),px=(ev.clientX-r.left)*(W/r.width);
+    let bi=0;for(let i=1;i<xs.length;i++)if(Math.abs(xs[i]-px)<Math.abs(xs[bi]-px))bi=i;const k=keys[bi],x=xs[bi];
+    xh.setAttribute('x1',x);xh.setAttribute('x2',x);xh.setAttribute('opacity',1);
+    let html=`<b>${fmtDateTR(k)}</b>`;
+    series.forEach((se,i)=>{const v=looks[i](k),dot=el.querySelector('.dot'+i);if(v!=null){dot.setAttribute('cx',x);dot.setAttribute('cy',Y(v));dot.setAttribute('opacity',1)}
+      html+=`<div class="r"><span>${se.name}</span><em>${v!=null?o.tipFmt(v):'–'}</em></div>`});
+    tip.innerHTML=html;tip.style.opacity=1;const sx=x*(r.width/W),tw=tip.offsetWidth;
+    tip.style.left=Math.min(Math.max(0,sx+12+tw>r.width?sx-tw-12:sx+12),r.width-tw)+'px';tip.style.top='6px';};
+  const leave=()=>{tip.style.opacity=0;xh.setAttribute('opacity',0);series.forEach((_,i)=>el.querySelector('.dot'+i).setAttribute('opacity',0))};
+  svg.addEventListener('pointermove',move);svg.addEventListener('pointerdown',move);svg.addEventListener('pointerleave',leave);
+}
+function niceTicks(lo,hi,n){const span=hi-lo,raw=span/n,mag=Math.pow(10,Math.floor(Math.log10(raw)));
+  const st=[1,2,2.5,5,10].map(k=>k*mag).find(k=>span/k<=n+1)||mag*10;const out=[];for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st)out.push(+v.toFixed(10));return out}
+
+/* ---------- controls & routing ---------- */
+function seg(id,key,opts){const el=$(id);
+  el.innerHTML=opts.map(([k,l])=>`<button data-k="${k}" aria-pressed="${state[key]===k}">${l}</button>`).join('');
+  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;state[key]=b.dataset.k;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};}
+document.querySelector('[aria-label="Para birimi"]').onclick=e=>{const b=e.target.closest('button');if(!b)return;state.cur=b.dataset.cur;
+  document.querySelectorAll('[data-cur]').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
+document.addEventListener('click',e=>{document.querySelectorAll('.info.open').forEach(i=>{if(!i.contains(e.target))i.classList.remove('open')})});
+/* ---------- metric explainers ---------- */
+const TERMS={
+  pe:{t:'F/K · Fiyat / Kazanç',p:['Hisse fiyatının, hisse başına son 12 aylık net kâra bölümü. <b>"Kârının kaç katına fiyatlanıyor"</b> demek.','Yüksek F/K, piyasanın kârda büyüme beklediğine ya da hissenin kârına göre yüksek fiyatlandığına işaret edebilir; düşük F/K bunun tersine. Tek başına ucuz/pahalı hükmü vermez.','Zarar eden şirkette hesaplanamaz, "–" görünür. Enflasyon muhasebesi (TMS 29) ve tek seferlik kalemler kârı dalgalandırabilir; sektörle birlikte okunur.']},
+  spe:{t:'Sektör F/K',p:['Şirketin bağlı olduğu BIST sektör endeksindeki şirketlerin F/K\'sı, piyasa değeri ağırlıklı. Büyük şirketler daha çok etkiler; yalnızca kâr eden şirketler hesaba girer.','Şirket F/K\'sı sektörün <b>altındaysa</b> kârına göre sektörden daha düşük, <b>üstündeyse</b> daha yüksek çarpanla fiyatlanıyor demektir. Büyüme beklentisi, kâr kalitesi ve iş modeli farkı bunu açıklayabilir.']},
+  pb:{t:'PD/DD · Piyasa Değeri / Defter Değeri',p:['Piyasa değerinin, bilançodaki özkaynağa bölümü. <b>"Varlıklarının kaç katına alınıyor"</b> demek.','<b>1\'in altı:</b> piyasa şirkete bilançodaki özkaynağından az değer biçiyor. <b>Yüksekse:</b> marka, büyüme gibi bilançoda görünmeyen değer fiyatlanıyor.','Perakende ve holding gibi sektörlerde doğal olarak farklı seviyelerde olur; sektörle kıyaslanır.']},
+  spb:{t:'Sektör PD/DD',p:['Sektör endeksindeki şirketlerin PD/DD\'si, piyasa değeri ağırlıklı.','Şirket değeri sektörün <b>altındaysa</b> defter değerine göre sektörden daha düşük, <b>üstündeyse</b> daha yüksek çarpanla fiyatlanıyor demektir. Kârlılık (özkaynak kârlılığı) farkı bunu açıklayabilir.']},
+  ev:{t:'FD/FAVÖK · Firma Değeri / FAVÖK',p:['Firma değeri (piyasa değeri + net borç), faiz, vergi ve amortisman öncesi kârın kaç katı. Borcu da hesaba kattığı için F/K\'dan daha adil bir kıyas sağlar.','<b>Düşükse</b> ucuz, <b>yüksekse</b> pahalı ya da güçlü büyüme bekleniyor. Ülkeler arası kıyasta en çok kullanılan çarpandır.']},
+  nav:{t:'Özkaynak = Net aktif değer (NAD)',p:['Yatırım ortaklıkları portföylerindeki şirketleri bilançoda gerçeğe uygun değerle (borsadakiler piyasa fiyatı, diğerleri değerleme raporu) taşır. Bu yüzden bilançodaki toplam özkaynak, portföyün net değeridir.','Çeyrek sonu itibarıyladır. Grafikte, bilanço KAP\'ta açıklandığı günden bir sonraki bilançonun açıklanmasına kadar kullanılır.']},
+  disc:{t:'NAD iskontosu',p:['1 − piyasa değeri / özkaynak. Piyasa değerinin, bilançodaki net aktif değerin yüzde kaç altında kaldığını gösterir.','GSYO ve holdinglerde iskonto yaygındır. <b>Azalması</b> piyasa değerinin özkaynağa yaklaştığını, <b>artması</b> uzaklaştığını gösterir. Emsallerle birlikte okunur.']},
+  gmcap:{t:'Grup toplam piyasa değeri',p:['7 şirketin borsa piyasa değerlerinin toplamı (her biri: fiyat × toplam hisse adedi).','Şirketlerin birbirindeki payları (ör. Gözde\'nin ŞOK, Penta ve Makina Takım payları) ayrıca düşülmez; yani bu rakam konsolide bir grup değeri değil, 7 borsa değerinin toplamıdır.']},
+  mcap:{t:'Piyasa değeri',p:['Hisse fiyatı × toplam hisse adedi. Borsanın şirketin tamamına biçtiği fiyat.','Hisse adedi sabitken fiyatla birlikte hareket eder. USD görünümünde günün kuruyla çevrilir.']}};
+let termEl=null;
+function showTerm(el){const m=TERMS[el.dataset.m];if(!m)return;hideTerm();termEl=document.createElement('div');termEl.className='term-pop';termEl.setAttribute('role','tooltip');
+  termEl.innerHTML=`<h3>${m.t}</h3>${m.p.map(x=>`<p>${x}</p>`).join('')}`;document.body.appendChild(termEl);
+  const r=el.getBoundingClientRect(),w=termEl.offsetWidth,h=termEl.offsetHeight;
+  let left=Math.min(Math.max(8,r.left),innerWidth-w-8),top=r.bottom+8;if(top+h>innerHeight-8)top=r.top-h-8;
+  termEl.style.left=left+'px';termEl.style.top=top+'px';}
+function hideTerm(){if(termEl){termEl.remove();termEl=null}}
+document.addEventListener('pointerover',e=>{const t=e.target.closest('.hint-term');if(t)showTerm(t)});
+document.addEventListener('pointerout',e=>{const t=e.target.closest('.hint-term');if(t&&!t.contains(e.relatedTarget))hideTerm()});
+document.addEventListener('click',e=>{const t=e.target.closest('.hint-term');if(t){e.stopPropagation();termEl?hideTerm():showTerm(t)}else if(termEl&&!termEl.contains(e.target))hideTerm()},true);
+addEventListener('scroll',hideTerm,{passive:true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.info.open').forEach(i=>i.classList.remove('open'))});
+// company page charts open on 1 month whenever the company page is entered from another page (or a direct link);
+// switching between companies on the company page keeps the period the user picked
+const CO_RANGES=['rangeP','rangeC','rangeNV','rangeGL'];
+function syncSeg(key){const el=$(key);if(el)el.querySelectorAll('button[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===state[key]))}
+function route(){const h=decodeURIComponent(location.hash.slice(1));const [p,t]=h.split('/');
+  const prevPage=state.page;
+  state.page=p==='sirket'?'sirket':p==='makro'?'makro':'grup';
+  if(state.page==='sirket'&&(prevPage!=='sirket'||!state.routed)){CO_RANGES.forEach(k=>{state[k]='1M';syncSeg(k)})}
+  state.routed=true;
+  if(t&&state.data&&co(t.toUpperCase()))state.sel=t.toUpperCase();
+  document.querySelectorAll('.tabs a').forEach(a=>a.dataset.page===state.page?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  $('page-grup').hidden=state.page!=='grup';$('page-sirket').hidden=state.page!=='sirket';$('page-makro').hidden=state.page!=='makro';
+  document.querySelector('[aria-label="Para birimi"]').hidden=state.page==='makro';
+  if(state.data){render();if(p)window.scrollTo({top:0})}}
+function updWrap(w){const max=w.scrollWidth-w.clientWidth;w.classList.toggle('sc',w.scrollLeft>2);w.classList.toggle('more',max>2&&w.scrollLeft<max-2)}
+function updWraps(){document.querySelectorAll('.tbl-wrap').forEach(updWrap);updNotes()}
+function updNotes(){const n=$('notes'),b=$('notesBody');if(!n||n.classList.contains('open'))return;$('notesMore').querySelector('span').textContent='Tüm açıklamaları göster'+($('navNote').hidden?'':' (NAD metodolojisi dahil)');n.classList.remove('fits');if(b.scrollHeight<=b.clientHeight+4)n.classList.add('fits')}
+$('notesMore').onclick=()=>{const n=$('notes'),o=n.classList.toggle('open');$('notesMore').setAttribute('aria-expanded',o);
+  $('notesMore').querySelector('span').textContent=o?'Daralt':'Tüm açıklamaları göster';if(!o)n.scrollIntoView({block:'nearest'})};
+document.addEventListener('scroll',e=>{const w=e.target;if(w&&w.classList&&w.classList.contains('tbl-wrap'))updWrap(w)},true);
+function render(){const {rows,bm}=computeRows();renderTape(rows,bm);$('tabSirket').href='#sirket/'+state.sel;
+  if(state.page==='grup')renderGroup(rows,bm);else if(state.page==='makro')renderMacro();else renderCompany(rows,bm);
+  renderNavNote();renderMacroNote();updWraps();}
+function renderNavNote(){const el=$('navNote'),D=state.data;const n=D.nav&&D.nav[state.sel];
+  const show=state.page==='sirket'&&n&&n.equity&&!$('navSec').hidden;el.hidden=!show;if(!show)return;
+  const c=co(state.sel),pts=Object.entries(n.equity_log).sort((a,b)=>a[0]<b[0]?-1:1),eff=n.equity_effective||{};
+  el.innerHTML=`<p><b>NAD iskontosu metodolojisi:</b> Girişim sermayesi yatırım ortaklıkları portföylerindeki şirketleri bilançoda gerçeğe uygun değerle taşır (borsadaki şirketler borsa fiyatıyla, borsada olmayanlar bağımsız değerleme raporuyla). Bu nedenle bilançodaki <b>Toplam Özkaynaklar</b> kalemi net aktif değer (NAD) olarak kullanılır.</p>
+  <p><b>Formül:</b> İskonto = 1 − Piyasa değeri / Toplam Özkaynaklar. Piyasa değeri = günlük kapanış fiyatı × ${nf(0).format(c.shares/1e6)} milyon hisse (toplam hisse adedi).</p>
+  <p><b>Veri kaynağı:</b> Toplam Özkaynaklar, ${c.name}'in KAP'ta yayımlanan finansal tablolarından alınır (açıklandığı haliyle, TMS 29 enflasyon düzeltmesi sonrası rakam; sonraki dönemlerde yeniden düzenlenmiş karşılaştırmalı rakamlar kullanılmaz). Kullanılan bilanço noktaları: ${pts.map(([d,v])=>`${fmtDateTR(d)} ${nf(2).format(v/1e9)} mlr TL${eff[d]?` (geçerli: ${fmtDateTR(eff[d])})`:''}`).join(' · ')}. Yeni finansal tablo açıklandığında TradingView üzerinden otomatik eklenir; ilk görüldüğü gün geçerlilik tarihi olarak kaydedilir ve ilk açıklanan rakam sonradan değişmez. Hisse fiyatı ve emsal GSYO verileri: TradingView.</p>
+  <p><b>Günlük hesap:</b> Her gün, o günün piyasa değeri, <b>o güne kadar KAP'ta açıklanmış</b> son bilançonun özkaynağına bölünür; özkaynak bir sonraki bilanço açıklanana kadar sabit kalır, piyasa değeri her gün değişir. Böylece grafikteki her gün, o gün piyasanın bildiği bilgiyle hesaplanır. Akşam (seans sonrası) açıklanan bilanço ertesi işlem gününden itibaren kullanılır. Açıklanma zamanları (KAP): 31.12.2025 bilançosu 27.02.2026 Cuma 20:03 → 02.03.2026'dan itibaren; 31.03.2026 bilançosu 29.04.2026 20:47 → 30.04.2026'dan itibaren; 30.06.2026 bilançosu 04.08.2026 21:29 → 05.08.2026'dan itibaren. 30.09.2025 bilançosunun açıklandığı haliyle rakamı bulunamadığından seri 02.03.2026'da başlar.</p>
+  <p><b>Bilinmesi gerekenler:</b> Bilançodaki portföy değeri dönem sonu itibarıyladır; borsadaki iştiraklerin (ŞOK %23,66, Penta %32,21, Makina Takım %14,60) fiyatı sonrasında değişse de bir sonraki bilançoya kadar yansımaz. Borsada olmayan iştiraklerin (Polinas, FLO, Türkiye Finans, Azmüsebat, Gözde Tech Ventures) değeri değerleme raporuna dayanır. Emsal GSYO tablosunda her şirketin kendi son bilançosu kullanılır.</p>`;}
+addEventListener('hashchange',route);
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>state.data&&render(),150)});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>state.data&&render());
+
+function applyData(D){state.data=D;fxAt=makeLookup(D.fx.history.concat([[new Date().toISOString().slice(0,10),D.fx.last]]));}
+function renderMeta(){const D=state.data;const up=new Date(D.updated_at),lastBar=D.companies[0].history.at(-1)[0];
+  $('updated').textContent=`Son güncelleme: ${up.toLocaleString('tr-TR',{timeZone:'Europe/Istanbul',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'})} · son işlem günü ${fmtDateTR(lastBar)}`;
+  $('srcline').textContent='Veriler ~15 dk gecikmeli · hafta içi yarım saatte bir güncellenir';
+  const st=staleInfo(up.getTime(),Date.now()),w=$('stale');
+  if(st){w.style.display='block';w.textContent=`Veriler ${st.hours<48?Math.round(st.hours)+' saattir':Math.round(st.hours/24)+' gündür'} güncellenmedi; en az iki otomatik güncelleme atlanmış görünüyor. Gösterilen rakamlar son başarılı güncellemeye aittir.`}else w.style.display='none';
+  const dw=$('dwarn'),ws=D.warnings||[];
+  if(ws.length){dw.style.display='block';dw.innerHTML=`<summary>Son güncellemede ${ws.length} veri kalemi alınamadı; bu kalemlerde bir önceki değer gösteriliyor.</summary><ul>${ws.map(x=>`<li>${String(x).replace(/[<>&]/g,ch=>({'<':'&lt;','>':'&gt;','&':'&amp;'}[ch]))}</li>`).join('')}</ul>`}else{dw.style.display='none';dw.innerHTML=''}}
+let lastCheck=Date.now();
+function refresh(){lastCheck=Date.now();
+  fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(D=>{
+    if(!state.data||D.updated_at===state.data.updated_at){renderMeta();return}
+    const y=scrollY;applyData(D);renderMeta();render();scrollTo({top:y});
+  }).catch(e=>console.warn('refresh failed',e));}
+setInterval(()=>{if(!document.hidden)refresh()},10*6e4);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastCheck>10*6e4)refresh()});
+fetch('data.json?t='+Date.now()).then(r=>r.json()).then(D=>{
+  applyData(D);
+  seg('rangeG','rangeG',[['1H','1H'],['1M','1A'],['YTD','YB'],['1Y','1Y']]);
+  seg('rangeP','rangeP',[['1H','1H'],['1M','1A'],['YTD','YB'],['1Y','1Y']]);
+  seg('rangeC','rangeC',[['1M','1A'],['YTD','YB'],['1Y','1Y']]);
+  seg('rangeGC','rangeGC',[['1M','1A'],['YTD','YB'],['1Y','1Y']]);
+  seg('rangeGL','rangeGL',[['1M','1A'],['YTD','YB'],['1Y','1Y']]);
+  seg('rangeNV','rangeNV',[['1M','1A'],['YTD','YB'],['1Y','1Y']]);
+  seg('rangeMP','rangeMP',[['1M','1A'],['YTD','YB'],['1Y','1Y'],['3Y','3Y'],['5Y','5Y']]);
+  seg('rangeMI','rangeMI',[['1M','1A'],['YTD','YB'],['1Y','1Y'],['3Y','3Y'],['5Y','5Y']]);
+  seg('heatMode','heatMode',[['pazar','Pazara göre'],['sektor','Sektöre göre']]);
+  renderMeta();
+  route();
+}).catch(e=>{document.querySelector('.wrap').innerHTML='<div class="err">Veri yüklenemedi. Lütfen sayfayı yenileyin.</div>';console.error(e)});
+</script>
+</body>
+</html>

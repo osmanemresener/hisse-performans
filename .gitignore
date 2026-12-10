@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env
+.env.*
+client_secret*.json
+oauth-client*.json
+token*.json
+gmail-refresh*.txt
+*.tmp
+_site/
+Mail&Passport.txt
