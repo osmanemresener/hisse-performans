@@ -1,0 +1,60 @@
+name: '10 Aralık geçici veri ve kapanış tetikleyicisi'
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: backup-dispatch-20261210
+  cancel-in-progress: false
+
+jobs:
+  trigger-updates:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == '1' && github.actor == 'osmanemresener'
+    runs-on: ubuntu-latest
+    timeout-minutes: 210
+    steps:
+      - name: Bugünün kalan veri ve kapanış saatlerini tetikle
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          local_date=$(TZ=Europe/Istanbul date +%F)
+          if [[ "$local_date" != '2026-12-10' ]]; then
+            echo 'Bu tetikleyici yalnızca 10 Aralık için geçerli.'
+            exit 0
+          fi
+          errors=0
+          for time in 16:20 16:50 17:20 17:50 18:20 18:35 18:50 19:15; do
+            at=$(date -d "2026-12-10T$time:00+03:00" +%s)
+            now=$(date +%s)
+            if (( now > at + 120 )); then continue; fi
+            if (( now < at + 20 )); then
+              echo "$time İstanbul saati için bekleniyor."
+              sleep "$((at + 20 - now))"
+            fi
+            if [[ "$time" == 18:35 || "$time" == 18:50 || "$time" == 19:15 ]]; then
+              old=$(curl -fsS --max-time 8 https://raw.githubusercontent.com/fatcagkoc/yildiz-dashboard/main/report_state.json || true)
+              if [[ $(jq -r '.last_sent // empty' <<< "$old" 2>/dev/null || true) == '2026-12-10' ]]; then
+                echo 'Eski sistemin bugün kapanış e-postası kaydı var. Yedek gönderim başlatılmadı.'
+                continue
+              fi
+            fi
+            since=$(date -u -d "@$at" +%FT%TZ)
+            native=$(gh api --method GET "repos/$REPOSITORY/actions/workflows/update.yml/runs"               -f event=schedule -f branch=main -f "created=>=$since" -f per_page=10               --jq '[.workflow_runs[] | select(.status != "completed" or .conclusion == "success")] | length') || native=0
+            if (( native > 0 )); then
+              echo "$time için GitHub zaten otomatik çalıştırma başlatmış."
+              continue
+            fi
+            if gh workflow run update.yml --repo "$REPOSITORY" --ref main -f test_report=false; then
+              echo "$time için standart güncelleme başlatıldı."
+            else
+              echo "::error::$time için yedek tetikleme başarısız."
+              errors=$((errors + 1))
+            fi
+          done
+          if (( errors > 0 )); then exit 1; fi
