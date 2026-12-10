@@ -2,10 +2,13 @@ name: Verileri güncelle ve yayınla
 
 on:
   schedule:
-    # UTC + 3. Regular slots 10:20–18:50, closing attempts 18:35 and 19:15.
-    - cron: '20,50 7-15 * * 1-5'
-    - cron: '35 15 * * 1-5'
-    - cron: '15 16 * * 1-5'
+    # Istanbul time. Regular slots 10:20–18:50, closing attempts 18:35 and 19:15.
+    - cron: '20,50 10-18 * * 1-5'
+      timezone: 'Europe/Istanbul'
+    - cron: '35 18 * * 1-5'
+      timezone: 'Europe/Istanbul'
+    - cron: '15 19 * * 1-5'
+      timezone: 'Europe/Istanbul'
   workflow_dispatch:
     inputs:
       test_report:
